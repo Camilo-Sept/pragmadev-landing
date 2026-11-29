@@ -5,7 +5,7 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 
 ## En curso
 
-- Sprint 1: esperando que elijas la dirección del hero (A, B o C) en el canvas "PragmaDev — Propuestas de hero".
+_(nada todavía: Sprint 2 por aprobar)_
 
 ## Por hacer
 
@@ -16,6 +16,7 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 ### Contenido principal
 5. **Hero + menú** (logo, mensaje principal, botones "Contáctanos" y WhatsApp, enlace discreto "Acceso equipo").
 6. **Servicios**: las 4 líneas (Desarrollo · Automatización e IA · Soporte · Equipo e infraestructura).
+6b. **Sección ¿Te suena?**: 6 problemas que se tachan y su solución, con botón "Cuéntanos el tuyo por WhatsApp".
 7. **Cómo trabajamos**: problema → diagnóstico sin costo → propuesta → entregas por etapas.
 8. **Quiénes somos**: equipo de ingenieros, +20 años, sectores, sin fotos ni nombres.
 
@@ -23,11 +24,11 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 9. **Formulario**: 3 campos, validación (correo **o** teléfono), sin doble envío, no pierde lo escrito si falla.
 10. **Envío por correo**: función serverless + servicio de correo + protección anti-spam; llega a
     contacto@pragmadev.com (o el correo de prueba mientras Ernesto lo confirma).
-11. **Botones de WhatsApp** con mensaje prellenado ("Quiero una cita" / "Quiero cotizar"); número configurable.
+11. **Botones de WhatsApp** con mensaje prellenado ("Quiero una cita" / "Quiero cotizar"), botón verde en el menú y botón flotante; número configurable.
 12. **Aviso de privacidad**: borrador para que lo revisen, publicado y enlazado desde el formulario.
 
 ### Demos (todas con etiqueta "Demo · datos de ejemplo")
-13. **Demo n8n: prospectos de WhatsApp**, flujo animado nodo por nodo.
+13. **Demo n8n: facturas que se capturan solas** (correo → IA lee RFC/monto/fecha → Excel → resumen semanal), flujo animado.
 14. **Demo inventario.**
 15. **Demo punto de venta.**
 16. **Demo control de visitas a planta.**
@@ -54,4 +55,4 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 - Backlog aprobado (29 nov 2026).
 - Sprint 1, tarea 1: skills de diseño buscadas con find-skills. Se usan frontend-design + taste-skill (adaptada); Impeccable descartada porque descarga un binario.
 - Sprint 1, tarea 2: logo para web en `brand/` (isotipo transparente, logo horizontal reconstruido con Syncopate Bold, favicons). Pendiente: original en vector.
-- Sprint 1, tarea 3: tres propuestas de hero (A flujo en vivo, B mosaico, C ¿te suena?).
+- Sprint 1, tarea 3: tres propuestas de hero y **dirección aprobada: "D · La mezcla"** (portada con mosaico de servicios, sección ¿Te suena? con 6 problemas, demo n8n de facturas, WhatsApp muy visible con botón flotante). Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X

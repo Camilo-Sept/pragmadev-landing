@@ -19,14 +19,15 @@ cotizador es una aplicación aparte para el equipo.
 **Visitante (público general)**
 - Entender qué hacemos: Desarrollo a la medida · Automatización e IA · Soporte técnico · Equipo e infraestructura
   (laptops, desktops, redes, CCTV).
-- Ver 5 demos visuales, marcadas como **"Demo"**: automatización n8n de prospectos por WhatsApp (flujo animado),
+- Ver 5 demos visuales, marcadas como **"Demo"**: automatización n8n de facturas que se capturan solas (flujo animado; cambió el 29 nov, antes era prospectos por WhatsApp),
   inventario, control de visitas a planta, dashboard de restaurante y punto de venta.
 - Leer quiénes somos (sin fotos ni nombres): "un equipo de ingenieros con más de 20 años resolviendo tecnología
   para empresas", experiencia en sectores como logística e industria, y cómo trabajamos:
   cuéntanos tu problema → diagnóstico sin costo → propuesta clara → entregas por etapas.
 - Dejar sus datos en un formulario de 3 campos: nombre, correo **o** teléfono, qué necesita (opciones + texto
   opcional).
-- Escribirnos directo por WhatsApp con mensaje prellenado ("Quiero una cita" / "Quiero cotizar").
+- Escribirnos directo por WhatsApp con mensaje prellenado ("Quiero una cita" / "Quiero cotizar"). El botón de WhatsApp es el elemento más visible de la página: botón principal en la portada, botón en el menú y botón flotante.
+- Ver una sección "¿Te suena?" con problemas comunes de negocio y su solución.
 - Leer el aviso de privacidad.
 
 **Equipo PragmaDev**
