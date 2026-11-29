@@ -1,0 +1,53 @@
+---
+import WaIcon from './WaIcon.astro';
+import { whatsappLink } from '../data/site';
+
+const steps = [
+  { t: 'Nos cuentas tu problema', d: 'Por WhatsApp o con el formulario, con tus palabras. No necesitas saber de tecnología.' },
+  { t: 'Diagnóstico sin costo', d: 'Una llamada de unos 20 minutos para entender qué pasa y qué te conviene. Sin compromiso.' },
+  { t: 'Propuesta clara', d: 'Qué incluye, cuánto cuesta y cuándo queda listo, por escrito y sin letras chiquitas.' },
+  { t: 'Entregas por etapas', d: 'Ves avances desde las primeras semanas y pruebas cada parte antes de seguir con la siguiente.' },
+];
+---
+<section id="como-trabajamos" class="how">
+  <div class="wrap">
+    <h2 class="display">Cómo trabajamos contigo</h2>
+    <ol class="steps">
+      {steps.map((s, i) => (
+        <li>
+          <span class="n" aria-hidden="true">{i + 1}</span>
+          <h3>{s.t}</h3>
+          <p>{s.d}</p>
+        </li>
+      ))}
+    </ol>
+    <a class="btn-wa cta" href={whatsappLink('Hola, quiero agendar un diagnóstico sin costo.')}><WaIcon size={20} />Agenda tu diagnóstico sin costo</a>
+  </div>
+</section>
+
+<style>
+  .how { padding: clamp(64px, 9vw, 112px) 0; }
+  h2 { font-size: clamp(24px, 2.6vw, 34px); margin-bottom: 48px; }
+  .steps { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: none; }
+  li { position: relative; display: flex; flex-direction: column; gap: 12px; padding-top: 72px; }
+  li::before { content: ''; position: absolute; top: 26px; left: 56px; right: -32px; height: 2px; background: linear-gradient(90deg, var(--blue), var(--green)); opacity: .5; }
+  li:last-child::before { display: none; }
+  .n {
+    position: absolute; top: 0; left: 0; width: 54px; height: 54px; border-radius: 14px;
+    background: var(--night-3); border: 1.5px solid var(--line);
+    font-family: var(--display); font-weight: 700; font-size: 22px; color: var(--green);
+    display: flex; align-items: center; justify-content: center;
+  }
+  h3 { font-size: 22px; line-height: 1.25; }
+  li p { color: var(--text-2); font-size: 17px; }
+  .cta { font-size: 17px; padding: 15px 24px; min-height: 52px; }
+  @media (max-width: 960px) {
+    .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    li::before { display: none; }
+  }
+  @media (max-width: 560px) {
+    .steps { grid-template-columns: 1fr; gap: 28px; }
+    li { padding-top: 0; padding-left: 72px; min-height: 54px; }
+    .cta { width: 100%; justify-content: center; }
+  }
+</style>

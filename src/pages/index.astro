@@ -3,6 +3,9 @@ import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
 import Servicios from '../components/Servicios.astro';
+import TeSuena from '../components/TeSuena.astro';
+import ComoTrabajamos from '../components/ComoTrabajamos.astro';
+import QuienesSomos from '../components/QuienesSomos.astro';
 import WhatsAppFab from '../components/WhatsAppFab.astro';
 import { site } from '../data/site';
 ---
@@ -10,8 +13,11 @@ import { site } from '../data/site';
   <Header />
   <main id="contenido">
     <Hero />
+    <TeSuena />
     <Servicios />
-    <!-- Próximos sprints: ¿Te suena?, cómo trabajamos, quiénes somos, demos, contacto -->
+    <ComoTrabajamos />
+    <QuienesSomos />
+    <!-- Próximos sprints: demos y contacto -->
   </main>
   <footer class="foot">
     <div class="wrap row">

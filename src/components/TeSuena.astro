@@ -1,0 +1,62 @@
+---
+import WaIcon from './WaIcon.astro';
+import { whatsappLink } from '../data/site';
+
+const problems = [
+  { p: 'Capturo facturas a mano a diario', s: 'Una automatización las lee y llena tu Excel' },
+  { p: 'No sé cuánto tengo en la bodega', s: 'Inventario con alertas de stock bajo' },
+  { p: 'Los clientes escriben y se pierden', s: 'Cada mensaje registrado y avisado' },
+  { p: 'La red de la oficina se cae a cada rato', s: 'Red bien instalada y soporte técnico' },
+  { p: 'Cobro con calculadora y libreta', s: 'Punto de venta con corte de caja' },
+  { p: 'No sé quién entra a mi planta', s: 'Control de visitas con gafete y reporte' },
+];
+---
+<section id="problemas" class="problems">
+  <div class="wrap grid">
+    <div class="intro">
+      <h2 class="display">¿Te suena alguno de estos problemas?</h2>
+      <p>Son los que más vemos en negocios como el tuyo, y todos tienen arreglo. Si el tuyo no está en la lista, cuéntanoslo igual.</p>
+      <a class="btn-wa cta" href={whatsappLink('Hola, tengo un problema en mi negocio y quiero ver si me pueden ayudar.')}><WaIcon size={20} />Cuéntanos el tuyo por WhatsApp</a>
+    </div>
+    <ul class="list" data-reveal>
+      {problems.map((x, i) => (
+        <li style={`--d:${i * 0.5}s`}>
+          <span class="p">{x.p}<span class="strike" aria-hidden="true"></span></span>
+          <span class="s">{x.s}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<script>
+  const list = document.querySelector('[data-reveal]');
+  if (list && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { list.classList.add('on'); io.disconnect(); }
+    }, { threshold: 0.15 });
+    io.observe(list);
+  } else if (list) { list.classList.add('on'); }
+</script>
+
+<style>
+  .problems { background: var(--night-2); border-top: 1px solid var(--line); padding: clamp(64px, 9vw, 112px) 0; }
+  .grid { display: flex; flex-wrap: wrap; gap: 56px 64px; align-items: flex-start; }
+  .intro { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+  h2 { font-size: clamp(24px, 2.6vw, 34px); }
+  .intro p { color: var(--text-2); font-size: 19px; max-width: 26em; }
+  .cta { align-self: flex-start; margin-top: 8px; font-size: 17px; padding: 15px 24px; min-height: 52px; }
+  .list { flex: 1 1 560px; min-width: 0; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+  li { padding: 22px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; }
+  .p { position: relative; align-self: flex-start; font-size: 20px; color: #A9B9DA; }
+  .strike { position: absolute; left: 0; right: 0; top: 52%; height: 2px; background: var(--green); transform-origin: left; transform: scaleX(1); }
+  :global(.js) .strike { transform: scaleX(0); }
+  .on .strike { animation: strike 2.4s ease-out forwards; animation-delay: var(--d); }
+  .s { font-size: 16px; font-weight: 600; color: var(--green); }
+  :global(.js) .s { opacity: 0; }
+  .on .s { animation: show 2.4s ease-out forwards; animation-delay: var(--d); }
+  @keyframes strike { 0%, 20% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } }
+  @keyframes show { 0%, 50% { opacity: 0; transform: translateX(-8px); } 85%, 100% { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { :global(.js) .strike { transform: scaleX(1); } :global(.js) .s { opacity: 1; } }
+  @media (max-width: 640px) { .list { grid-template-columns: 1fr; } .cta { width: 100%; justify-content: center; } }
+</style>
