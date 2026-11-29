@@ -5,17 +5,11 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 
 ## En curso
 
-- Sprint 2: tareas 4, 5 y 6 construidas; falta publicar en Vercel y que las pruebes.
+- Sprint 2: publicado en https://pragmadev-landing.vercel.app, esperando tu prueba.
 
 ## Por hacer
 
 ### Base y dirección visual
-4. **Proyecto base y despliegue de prueba**: estructura del sitio, colores y tipografías de la dirección elegida,
-   publicado en una URL de prueba de Vercel. _Pruebas:_ abres la URL en tu celular.
-
-### Contenido principal
-5. **Hero + menú** (logo, mensaje principal, botones "Contáctanos" y WhatsApp, enlace discreto "Acceso equipo").
-6. **Servicios**: las 4 líneas (Desarrollo · Automatización e IA · Soporte · Equipo e infraestructura).
 6b. **Sección ¿Te suena?**: 6 problemas que se tachan y su solución, con botón "Cuéntanos el tuyo por WhatsApp".
 7. **Cómo trabajamos**: problema → diagnóstico sin costo → propuesta → entregas por etapas.
 8. **Quiénes somos**: equipo de ingenieros, +20 años, sectores, sin fotos ni nombres.
@@ -37,7 +31,7 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 ### Cierre
 18. **Pie de página + SEO básico**: título, descripción, imagen para compartir en WhatsApp/Facebook, favicon.
 19. **Revisión final en celular y velocidad** (menos de 3 s con datos móviles) y las 9 pruebas del PRD.
-20. **Conectar el dominio pragmadev.com** (con Ernesto) y publicar.
+20. **Conectar el dominio pragmadev.com** (con Ernesto) y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
@@ -55,4 +49,5 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 - Backlog aprobado (29 nov 2026).
 - Sprint 1, tarea 1: skills de diseño buscadas con find-skills. Se usan frontend-design + taste-skill (adaptada); Impeccable descartada porque descarga un binario.
 - Sprint 1, tarea 2: logo para web en `brand/` (isotipo transparente, logo horizontal reconstruido con Syncopate Bold, favicons). Pendiente: original en vector.
+- Sprint 2: proyecto Astro (tarea 4), portada + menú + botón flotante de WhatsApp (tarea 5) y sección de servicios (tarea 6). URL de prueba: https://pragmadev-landing.vercel.app
 - Sprint 1, tarea 3: tres propuestas de hero y **dirección aprobada: "D · La mezcla"** (portada con mosaico de servicios, sección ¿Te suena? con 6 problemas, demo n8n de facturas, WhatsApp muy visible con botón flotante). Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X
