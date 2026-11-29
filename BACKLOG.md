@@ -5,17 +5,11 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 
 ## En curso
 
-_(nada todavía)_
+- Sprint 1: esperando que elijas la dirección del hero (A, B o C) en el canvas "PragmaDev — Propuestas de hero".
 
 ## Por hacer
 
 ### Base y dirección visual
-1. **Buscar skills de diseño** con find-skills, revisarlas y elegir cuáles usar (junto con frontend-design).
-   _Pruebas:_ ves la lista de skills encontradas con su fuente, y decides cuáles se instalan.
-2. **Logo listo para web**: limpiar los JPG (fondo transparente, versión clara y oscura) o integrar el vector si
-   aparece. _Pruebas:_ el logo se ve nítido sobre fondo azul noche, en grande y como favicon.
-3. **2–3 propuestas visuales de la parte de arriba (hero)**, distintas entre sí, para elegir dirección.
-   _Pruebas:_ las ves, eliges una y dices qué cambiarías.
 4. **Proyecto base y despliegue de prueba**: estructura del sitio, colores y tipografías de la dirección elegida,
    publicado en una URL de prueba de Vercel. _Pruebas:_ abres la URL en tu celular.
 
@@ -57,3 +51,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 ## Terminado
 
 - PRD aprobado (29 nov 2026).
+- Backlog aprobado (29 nov 2026).
+- Sprint 1, tarea 1: skills de diseño buscadas con find-skills. Se usan frontend-design + taste-skill (adaptada); Impeccable descartada porque descarga un binario.
+- Sprint 1, tarea 2: logo para web en `brand/` (isotipo transparente, logo horizontal reconstruido con Syncopate Bold, favicons). Pendiente: original en vector.
+- Sprint 1, tarea 3: tres propuestas de hero (A flujo en vivo, B mosaico, C ¿te suena?).
