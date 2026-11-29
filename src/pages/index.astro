@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Servicios from '../components/Servicios.astro';
+import WhatsAppFab from '../components/WhatsAppFab.astro';
+import { site } from '../data/site';
+---
+<Base>
+  <Header />
+  <main id="contenido">
+    <Hero />
+    <Servicios />
+    <!-- Próximos sprints: ¿Te suena?, cómo trabajamos, quiénes somos, demos, contacto -->
+  </main>
+  <footer class="foot">
+    <div class="wrap row">
+      <span>PragmaDev, {site.city}</span>
+      <a href={site.cotizadorUrl}>Acceso equipo</a>
+    </div>
+  </footer>
+  <WhatsAppFab />
+</Base>
+
+<style>
+  .foot { padding: 40px 0 110px; color: var(--text-3); font-size: 15px; }
+  .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .foot a { color: var(--text-3); }
+</style>

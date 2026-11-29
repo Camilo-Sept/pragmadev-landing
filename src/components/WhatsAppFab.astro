@@ -1,0 +1,24 @@
+---
+import WaIcon from './WaIcon.astro';
+import { whatsappLink } from '../data/site';
+---
+<a class="fab" href={whatsappLink()} aria-label="Escríbenos por WhatsApp">
+  <WaIcon size={30} />
+</a>
+
+<style>
+  .fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 30;
+    width: 64px; height: 64px; border-radius: 50%;
+    background: var(--green); color: var(--night);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+    animation: ring 2.4s ease-out infinite;
+    transition: background .15s ease, transform .15s ease;
+  }
+  .fab:hover { background: var(--green-hover); transform: scale(1.05); }
+  @keyframes ring {
+    0%, 100% { box-shadow: 0 8px 24px rgba(0,0,0,.35), 0 0 0 0 rgba(16, 227, 106, .5); }
+    50% { box-shadow: 0 8px 24px rgba(0,0,0,.35), 0 0 0 12px rgba(16, 227, 106, 0); }
+  }
+</style>

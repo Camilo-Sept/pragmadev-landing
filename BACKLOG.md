@@ -5,7 +5,7 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 
 ## En curso
 
-_(nada todavía: Sprint 2 por aprobar)_
+- Sprint 2: tareas 4, 5 y 6 construidas; falta publicar en Vercel y que las pruebes.
 
 ## Por hacer
 

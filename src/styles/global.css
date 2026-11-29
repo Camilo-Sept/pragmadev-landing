@@ -1,0 +1,68 @@
+@import '@fontsource/syncopate/700.css';
+@import '@fontsource/familjen-grotesk/400.css';
+@import '@fontsource/familjen-grotesk/500.css';
+@import '@fontsource/familjen-grotesk/600.css';
+@import '@fontsource/familjen-grotesk/700.css';
+
+:root {
+  --night: #03173A;
+  --night-2: #061F4A;
+  --night-3: #082656;
+  --line: #16336B;
+  --blue: #0464E9;
+  --sky: #0291F5;
+  --cyan: #00C2E8;
+  --green: #10E36A;
+  --green-hover: #3BF087;
+  --text: #FFFFFF;
+  --text-2: #C9D5EE;
+  --text-3: #8EA3CC;
+  --display: 'Syncopate', system-ui, sans-serif;
+  --body: 'Familjen Grotesk', system-ui, sans-serif;
+  --wrap: 1280px;
+  --pad: clamp(20px, 4vw, 32px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 18px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; }
+p { margin: 0; }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding-inline: var(--pad); }
+
+.display { font-family: var(--display); font-weight: 700; line-height: 1.2; text-transform: uppercase; letter-spacing: .01em; }
+
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px; }
+
+.skip {
+  position: absolute; left: 16px; top: -60px; z-index: 50;
+  background: var(--green); color: var(--night); padding: 10px 16px; border-radius: 8px; font-weight: 700;
+}
+.skip:focus { top: 16px; }
+
+/* Botón de WhatsApp: el elemento más visible de la página */
+.btn-wa {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--green); color: var(--night);
+  font-weight: 700; text-decoration: none;
+  border-radius: 999px; min-height: 44px;
+  transition: background .15s ease, transform .15s ease;
+}
+.btn-wa:hover { background: var(--green-hover); }
+.btn-wa:active { transform: scale(.98); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
