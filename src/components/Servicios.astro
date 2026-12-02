@@ -1,6 +1,5 @@
 ---
-import WaIcon from './WaIcon.astro';
-import { services, whatsappLink } from '../data/site';
+import { services } from '../data/site';
 ---
 <section id="servicios" class="services">
   <div class="wrap">
@@ -18,7 +17,7 @@ import { services, whatsappLink } from '../data/site';
           <ul class="examples">
             {s.examples.map((e) => <li>{e}</li>)}
           </ul>
-          <a class="ask" href={whatsappLink(s.message)}><WaIcon size={18} />Pregúntanos por esto</a>
+          <a class="ask" href="#cotizar" data-pick-service={s.option}>Cotizar este servicio</a>
         </article>
       ))}
     </div>

@@ -1,44 +1,139 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/logo-horizontal.png';
-import WaIcon from './WaIcon.astro';
-import { site, whatsappLink } from '../data/site';
+import { site, services, serviceIcons } from '../data/site';
 ---
-<header class="header">
+<header class="header" data-header>
   <div class="wrap bar">
     <a href="/" class="brand" aria-label="PragmaDev, inicio">
       <Image src={logo} alt="PragmaDev" height={30} widths={[135, 270]} sizes="135px" loading="eager" />
     </a>
-    <nav aria-label="Principal" class="nav">
-      <a href="#servicios" class="link">Servicios</a>
+
+    <nav aria-label="Principal" class="nav" id="menu" data-menu>
+      <div class="dd" data-dd>
+        <button type="button" class="link dd-btn" aria-expanded="false" aria-controls="submenu-servicios" data-dd-btn>
+          Servicios
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="panel" id="submenu-servicios">
+          <div class="wrap panel-grid">
+            {services.map((s) => (
+              <a class="item" href={`#${s.id}`}>
+                <span class="ico" style={`background:${s.color}`}>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={s.ink} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={serviceIcons[s.id]} />
+                </span>
+                <strong>{s.name}</strong>
+                <span class="short">{s.short}</span>
+              </a>
+            ))}
+            <div class="diag">
+              <strong>¿No sabes qué necesitas?</strong>
+              <span>Cuéntanos el problema y te decimos cómo resolverlo, sin costo.</span>
+              <a href="#cotizar" class="diag-btn">Pedir diagnóstico</a>
+            </div>
+          </div>
+        </div>
+      </div>
       <a href="#como-trabajamos" class="link">Cómo trabajamos</a>
       <a href="#nosotros" class="link">Nosotros</a>
-      <a href="#contacto" class="link">Contacto</a>
       <a href={site.cotizadorUrl} class="link team">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
         Acceso equipo
       </a>
-      <a href={whatsappLink()} class="btn-wa small"><WaIcon size={18} />WhatsApp</a>
     </nav>
+
+    <div class="right">
+      <a href="#cotizar" class="cta">Cotizar</a>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-burger>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
+<script>
+  const header = document.querySelector('[data-header]');
+  const dd = header?.querySelector('[data-dd]');
+  const ddBtn = header?.querySelector<HTMLButtonElement>('[data-dd-btn]');
+  const burger = header?.querySelector<HTMLButtonElement>('[data-burger]');
+  const menu = header?.querySelector('[data-menu]');
+
+  const setDd = (open: boolean) => {
+    dd?.classList.toggle('open', open);
+    ddBtn?.setAttribute('aria-expanded', String(open));
+  };
+  const setMenu = (open: boolean) => {
+    menu?.classList.toggle('open', open);
+    burger?.setAttribute('aria-expanded', String(open));
+    burger?.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+
+  ddBtn?.addEventListener('click', () => setDd(!dd?.classList.contains('open')));
+  burger?.addEventListener('click', () => setMenu(!menu?.classList.contains('open')));
+
+  // Cerrar al elegir una opción, al dar clic fuera o con Escape
+  header?.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', () => { setDd(false); setMenu(false); }));
+  document.addEventListener('click', (e) => {
+    if (header && !header.contains(e.target as Node)) { setDd(false); setMenu(false); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { setDd(false); setMenu(false); }
+  });
+</script>
+
 <style>
-  .header {
-    position: sticky; top: 0; z-index: 20;
-    background: rgba(3, 23, 58, .92);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid transparent;
-  }
+  .header { position: sticky; top: 0; z-index: 40; background: #03173A; border-bottom: 1px solid var(--line); }
   .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
   .brand img { height: 30px; width: auto; }
-  .nav { display: flex; align-items: center; gap: 26px; font-size: 16px; }
-  .link { text-decoration: none; color: #B9C8E6; }
-  .link:hover { color: #fff; }
-  .team { display: inline-flex; align-items: center; gap: 6px; color: #7F93BD; font-size: 14px; }
-  .small { font-size: 15px; padding: 10px 18px; }
-  @media (max-width: 820px) {
-    .link { display: none; }
-    .brand img { height: 24px; }
+  .nav { display: flex; align-items: center; gap: 28px; font-size: 16px; margin-left: auto; }
+  .link { text-decoration: none; color: #B9C8E6; background: none; border: 0; font: inherit; cursor: pointer; padding: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+  .link:hover, .open > .dd-btn { color: #fff; }
+  .dd-btn svg { transition: transform .2s ease; }
+  .open > .dd-btn svg { transform: rotate(180deg); }
+  .team { color: #7F93BD; font-size: 14px; }
+  .right { display: flex; align-items: center; gap: 10px; }
+  .cta { background: var(--green); color: var(--night); font-weight: 700; text-decoration: none; padding: 11px 22px; border-radius: 10px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; transition: background .15s ease; }
+  .cta:hover { background: var(--green-hover); }
+  .burger { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; border-radius: 10px; color: #fff; align-items: center; justify-content: center; cursor: pointer; }
+
+  /* Submenú de servicios */
+  .panel { position: fixed; left: 0; right: 0; top: 76px; background: var(--night-2); border-bottom: 1px solid var(--line); box-shadow: 0 30px 60px rgba(0,0,0,.4); visibility: hidden; opacity: 0; transform: translateY(-6px); transition: opacity .18s ease, transform .18s ease, visibility .18s; }
+  .dd.open .panel { visibility: visible; opacity: 1; transform: none; }
+  @media (hover: hover) and (min-width: 961px) {
+    .dd:hover .panel, .dd:focus-within .panel { visibility: visible; opacity: 1; transform: none; }
   }
+  .panel-grid { padding-block: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) 280px; gap: 16px; }
+  .item { text-decoration: none; color: #fff; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px; transition: background .15s ease; }
+  .item:hover { background: var(--night-3); }
+  .ico { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+  .item strong { font-size: 18px; line-height: 1.25; }
+  .short { font-size: 15px; color: #A9B9DA; line-height: 1.45; }
+  .diag { background: #0B2E66; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px; }
+  .diag strong { font-size: 18px; }
+  .diag span { font-size: 15px; color: var(--text-2); }
+  .diag-btn { margin-top: auto; background: var(--green); color: var(--night); text-decoration: none; font-weight: 700; padding: 12px 16px; border-radius: 10px; text-align: center; }
+
+  @media (max-width: 960px) {
+    .brand img { height: 24px; }
+    .burger { display: inline-flex; }
+    .nav {
+      position: fixed; left: 0; right: 0; top: 76px; bottom: 0; overflow-y: auto;
+      background: var(--night); flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--pad) 120px;
+      visibility: hidden; opacity: 0; transition: opacity .18s ease, visibility .18s;
+    }
+    .nav.open { visibility: visible; opacity: 1; }
+    .nav > .link, .dd-btn { font-size: 19px; color: #fff; padding: 14px 0; border-bottom: 1px solid var(--line); width: 100%; justify-content: space-between; }
+    .team { font-size: 16px; color: #8EA3CC; }
+    .panel { position: static; visibility: visible; opacity: 1; transform: none; display: none; box-shadow: none; border: 0; background: transparent; }
+    .dd.open .panel { display: block; }
+    .panel-grid { grid-template-columns: 1fr; padding: 8px 0; gap: 4px; }
+    .panel-grid.wrap { padding-inline: 0; }
+    .item { flex-direction: row; align-items: center; padding: 10px 8px; }
+    .item .short { display: none; }
+    .ico { width: 38px; height: 38px; flex-shrink: 0; }
+    .item strong { font-size: 17px; }
+    .diag { display: none; }
+  }
+  @media (max-width: 420px) { .cta { padding: 10px 16px; } }
 </style>

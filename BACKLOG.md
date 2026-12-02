@@ -5,7 +5,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-_(nada: Sprint 5 por aprobar)_
+- Sprint 5: portada con formulario (28), menú con submenú (29) y dos botones flotantes (30) publicados; esperando tu prueba.
 
 ## Por hacer
 
