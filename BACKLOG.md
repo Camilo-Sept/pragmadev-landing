@@ -15,9 +15,6 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 10. **Envío por correo**: función serverless + Resend + anti-spam; llega a ventas@pragmadev.com.mx. Necesita cuenta de Resend y acceso al DNS.
 
 ### Ilustraciones de pantallas (antes "demos"; marcadas "Ejemplo", datos ficticios)
-14. **Inventario.**
-16. **Control de visitas** con QR y foto.
-17. **Dashboard de ventas de restaurante.**
 
 ### Cierre
 19. **Revisión final** en celular y velocidad (menos de 3 s) y las 10 pruebas del PRD.
@@ -39,6 +36,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
+- Pantallas de ejemplo (14, 16, 17): sección "Así se ven los sistemas que hacemos" con inventario, control de visitas y dashboard de ventas, datos ficticios y etiqueta de ejemplo (1 dic 2026).
 - Sprint 8: aviso de privacidad conforme a la LFPDPPP 2025 (12, falta nombre legal y domicilio), SEO según Google Search Central: título local, canónica, sitemap, robots, datos estructurados ProfessionalService y FAQPage, imagen para compartir, noindex en la URL de prueba (18). Guía en docs/SEO.md.
 - Sprint 7: sección de experiencia con 6 proyectos reales sin nombres (35), Nosotros reescrito con logo animado y las 6 razones con íconos, preguntas frecuentes con horario y datos estructurados para Google (33), menú con Experiencia y Preguntas, horario en el pie. "T.I." con puntos.
 - Sprint 6: servicios en tarjetas con pantallas animadas (31), problemas sin tachado (32), animaciones con GSAP: entrada de portada, tarjetas y pasos al hacer scroll, línea de Cómo trabajamos (36, nueva). Skills nuevas: gsap-animaciones y animaciones-emil. Las pantallas de flujo n8n (13) y punto de venta (15) quedaron dentro de las tarjetas de servicios. Ajuste tras tu prueba: animaciones más lentas y logo de "Nosotros" con cuadritos animados que entran a la P.

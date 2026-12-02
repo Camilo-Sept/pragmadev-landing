@@ -45,6 +45,21 @@ mm.add(
       onEnter: (els) => gsap.to(els, { y: 0, autoAlpha: 1, duration: 1.2, stagger: 0.2, overwrite: true }),
     });
 
+    // 2b) Ejemplos: las tarjetas entran juntas y las barras del dashboard crecen una vez.
+    gsap.set('[data-ex]', { y: 36, autoAlpha: 0 });
+    ScrollTrigger.batch('[data-ex]', {
+      start: 'top 85%',
+      once: true,
+      onEnter: (els) => gsap.to(els, { y: 0, autoAlpha: 1, duration: 1.2, stagger: 0.2, overwrite: true }),
+    });
+    const bars = $('[data-bar]');
+    if (bars.length) {
+      gsap.fromTo(bars, { scaleY: 0 }, {
+        scaleY: 1, duration: 1.4, ease: 'power3.out', stagger: { each: 0.06 },
+        scrollTrigger: { trigger: bars[0].closest('[data-ex]'), start: 'top 75%', once: true },
+      });
+    }
+
     // 3) Problemas comunes: aparecen suave, sin moverse mucho (es texto para leer).
     gsap.set('[data-problem]', { y: 12, autoAlpha: 0 });
     ScrollTrigger.batch('[data-problem]', {

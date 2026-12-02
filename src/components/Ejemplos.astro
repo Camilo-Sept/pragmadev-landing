@@ -1,0 +1,170 @@
+---
+// Tres sistemas de ejemplo dibujados desde cero con datos ficticios (no son clientes reales).
+const stock = [
+  { n: 'Cable UTP Cat6 (m)', c: 'RED-014', q: 840, min: 300, s: 'ok' },
+  { n: 'Tóner HP 26A', c: 'IMP-207', q: 3, min: 5, s: 'low' },
+  { n: 'Switch 24 puertos', c: 'RED-102', q: 6, min: 2, s: 'ok' },
+  { n: 'Cámara domo 4 MP', c: 'CCTV-31', q: 2, min: 4, s: 'low' },
+  { n: 'Mouse inalámbrico', c: 'ACC-009', q: 27, min: 10, s: 'ok' },
+];
+const hours = [
+  { h: '9', v: 22 }, { h: '10', v: 30 }, { h: '11', v: 38 }, { h: '12', v: 62 }, { h: '13', v: 92 },
+  { h: '14', v: 100 }, { h: '15', v: 70 }, { h: '16', v: 40 }, { h: '17', v: 34 }, { h: '18', v: 48 }, { h: '19', v: 76 }, { h: '20', v: 84 },
+];
+---
+<section id="ejemplos" class="ex">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="display">Así se ven los sistemas que hacemos</h2>
+      <p>Tres ejemplos de lo que podemos construir para tu negocio. Cada uno se adapta a cómo trabajas tú.</p>
+    </div>
+
+    <div class="grid">
+      <figure class="card" data-ex data-anim>
+        <div class="screen" aria-hidden="true">
+          <div class="app">
+            <div class="bar"><b>Inventario</b><span class="search">Buscar producto…</span></div>
+            <div class="alert"><span class="dot"></span>2 productos con stock bajo</div>
+            <table>
+              <thead><tr><th>Producto</th><th>Clave</th><th>Existencia</th><th></th></tr></thead>
+              <tbody>
+                {stock.map((r) => (
+                  <tr class={r.s}>
+                    <td>{r.n}</td><td class="mono">{r.c}</td><td class="num">{r.q}</td>
+                    <td><span class={`chip ${r.s}`}>{r.s === 'low' ? 'Bajo' : 'OK'}</span></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <figcaption>
+          <h3>Inventario</h3>
+          <p>Existencias en tiempo real, entradas y salidas, y aviso cuando algo está por acabarse.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-ex data-anim>
+        <div class="screen tablet-bg" aria-hidden="true">
+          <div class="tablet">
+            <div class="visit">
+              <div class="who">
+                <span class="avatar"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#8EA3CC" stroke-width="1.6"><circle cx="12" cy="9" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+                <div><b>Laura Méndez</b><span>Proveedor · Recibe: Compras</span></div>
+              </div>
+              <div class="qr"><span class="qr-grid"></span><span class="qr-scan"></span></div>
+            </div>
+            <div class="rows">
+              <span><i>Entrada</i><b>10:42</b></span>
+              <span><i>Gafete</i><b>V-018</b></span>
+              <span><i>Estado</i><b class="in">Dentro</b></span>
+            </div>
+            <div class="notice">Aviso enviado a Compras por WhatsApp</div>
+            <div class="today"><span><b>14</b> visitas hoy</span><span><b>3</b> dentro ahora</span></div>
+          </div>
+        </div>
+        <figcaption>
+          <h3>Control de visitas</h3>
+          <p>Registro con QR y foto, gafete y aviso automático a quien recibe. Sabes quién está dentro en todo momento.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-ex data-anim>
+        <div class="screen" aria-hidden="true">
+          <div class="app">
+            <div class="bar"><b>Ventas de hoy</b><span class="date">Sucursal Centro</span></div>
+            <div class="kpis">
+              <span><i>Venta</i><b>$18,420</b></span>
+              <span><i>Tickets</i><b>96</b></span>
+              <span><i>Promedio</i><b>$192</b></span>
+            </div>
+            <div class="chart">
+              {hours.map((x) => (
+                <span class="col"><span class="b" data-bar style={`height:${x.v}%`}></span><i>{x.h}</i></span>
+              ))}
+            </div>
+            <div class="top"><span>Más vendido: <b>Enchiladas suizas</b></span><span>Hora pico: <b>14:00</b></span></div>
+          </div>
+        </div>
+        <figcaption>
+          <h3>Dashboard de ventas</h3>
+          <p>Lo que vendes por hora, día y platillo, para decidir con datos y no a ojo.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="note">Ejemplos con datos ficticios.</p>
+  </div>
+</section>
+
+<style>
+  .ex { padding: clamp(64px, 9vw, 112px) 0; border-top: 1px solid var(--line); scroll-margin-top: 76px; }
+  .head { display: flex; flex-wrap: wrap; gap: 20px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px; }
+  h2 { font-size: clamp(24px, 2.6vw, 32px); max-width: 20ch; }
+  .head p { color: var(--text-2); max-width: 30em; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .card { margin: 0; background: var(--night-3); border: 1.5px solid var(--line); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+  figcaption { padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+  h3 { font-size: 21px; }
+  figcaption p { color: var(--text-2); font-size: 16px; }
+  .note { margin-top: 20px; font-size: 13px; color: #7F93BD; }
+
+  .screen { height: 280px; background: #0B2E66; padding: 22px 18px 0; box-sizing: border-box; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+  .app { width: 100%; height: 100%; background: #F5F8FF; color: #0B1B3A; border-radius: 10px 10px 0 0; padding: 12px; box-sizing: border-box; font-size: 11px; display: flex; flex-direction: column; gap: 8px; }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .bar b { font-size: 13px; }
+  .search, .date { background: #E4EBFA; color: #5E6E8F; border-radius: 6px; padding: 4px 8px; font-size: 10px; }
+
+  /* Inventario */
+  .alert { background: #FFF1E6; color: #9A4A07; border-radius: 6px; padding: 6px 8px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: #E8731A; animation: blink 1.8s steps(1) infinite; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-weight: 600; color: #5E6E8F; padding: 4px 3px; border-bottom: 1px solid #DCE6FB; }
+  td { padding: 5px 3px; border-bottom: 1px solid #EEF2FB; }
+  .mono { color: #5E6E8F; }
+  .num { font-weight: 700; }
+  tr.low .num { color: #B3261E; }
+  .chip { border-radius: 999px; padding: 1px 7px; font-weight: 700; font-size: 10px; }
+  .chip.ok { background: #DDF7E8; color: #0A7A3C; }
+  .chip.low { background: #FDE3E1; color: #B3261E; }
+
+  /* Visitas */
+  .tablet-bg { background: #0A3550; align-items: center; padding: 18px; }
+  .tablet { width: 100%; max-width: 300px; background: #F5F8FF; color: #0B1B3A; border-radius: 16px; border: 8px solid #1A2740; padding: 12px; box-sizing: border-box; font-size: 11px; display: flex; flex-direction: column; gap: 9px; }
+  .visit { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .who { display: flex; gap: 8px; align-items: center; }
+  .who div { display: flex; flex-direction: column; }
+  .who b { font-size: 13px; }
+  .who span { color: #5E6E8F; font-size: 10px; }
+  .avatar { width: 40px; height: 40px; border-radius: 10px; background: #E4EBFA; display: flex; align-items: center; justify-content: center; }
+  .qr { width: 46px; height: 46px; position: relative; flex-shrink: 0; overflow: hidden; border-radius: 4px; }
+  .qr-grid { position: absolute; inset: 0; background:
+      conic-gradient(#0B1B3A 25%, transparent 0 50%, #0B1B3A 0 75%, transparent 0) 0 0 / 9px 9px,
+      #fff; border: 3px solid #0B1B3A; box-sizing: border-box; }
+  .qr-scan { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--green); box-shadow: 0 0 6px var(--green); animation: qr 2.6s ease-in-out infinite alternate; }
+  .rows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .rows span { background: #fff; border-radius: 6px; padding: 6px; display: flex; flex-direction: column; }
+  .rows i { font-style: normal; color: #5E6E8F; font-size: 10px; }
+  .rows b { font-size: 12px; }
+  .in { color: #0A7A3C; }
+  .notice { background: #DDF7E8; color: #0A7A3C; border-radius: 6px; padding: 6px 8px; font-weight: 600; }
+  .today { display: flex; justify-content: space-between; color: #5E6E8F; }
+  .today b { color: #0B1B3A; }
+
+  /* Dashboard */
+  .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .kpis span { background: #fff; border-radius: 6px; padding: 6px 8px; display: flex; flex-direction: column; }
+  .kpis i { font-style: normal; color: #5E6E8F; font-size: 10px; }
+  .kpis b { font-size: 14px; }
+  .chart { flex: 1; display: flex; align-items: flex-end; gap: 4px; padding: 4px 2px 0; min-height: 0; }
+  .col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 2px; }
+  .b { width: 100%; background: linear-gradient(180deg, var(--sky), var(--blue)); border-radius: 3px 3px 0 0; transform-origin: bottom; }
+  .col:nth-child(6) .b { background: linear-gradient(180deg, var(--green), #0AB956); }
+  .col i { font-style: normal; color: #5E6E8F; font-size: 9px; }
+  .top { display: flex; justify-content: space-between; gap: 8px; color: #5E6E8F; font-size: 10px; padding-bottom: 6px; }
+  .top b { color: #0B1B3A; }
+
+  @keyframes blink { 50% { opacity: .25; } }
+  @keyframes qr { from { transform: translateY(0); } to { transform: translateY(44px); } }
+
+  @media (max-width: 1000px) { .grid { grid-template-columns: 1fr; max-width: 560px; } }
+</style>
