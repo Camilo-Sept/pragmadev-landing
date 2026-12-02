@@ -11,7 +11,7 @@ _(nada: PRD v2 y este backlog por aprobar)_
 
 ### Rediseño (PRD v2)
 26. **Diseño en canvas del rediseño**: portada con formulario a la derecha, menú con submenú y "Cotizar", tarjetas de servicios con ilustración de pantalla, dos botones flotantes. Se aprueba antes de construir.
-27. **Textos nuevos**: frase de portada sobria, servicios con el detalle real (Soporte y Redes reescritos), "Por qué nosotros", Quiénes somos más profesional.
+27. **Textos nuevos**: frase de portada sobria, servicios con el detalle real (Soporte y Redes reescritos, incluyendo venta de equipo), "Por qué nosotros", Quiénes somos más profesional.
 28. **Portada con formulario** (construir lo aprobado): enviar por WhatsApp (sin servidor) o por correo.
 29. **Menú con submenú de servicios + botón Cotizar**, también en celular.
 30. **Dos botones flotantes** (WhatsApp y correo) y quitar los demás botones de WhatsApp de la página.

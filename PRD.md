@@ -1,7 +1,7 @@
 # PRD — Landing de PragmaDev
 
 **Versión:** 2 (borrador para aprobación) · **Fecha:** 1 dic 2026 · **Dueños:** Camilo y Ernesto
-**Cambios de la v2:** nuevo enfoque "tu departamento de TI", portada con formulario, solo dos botones flotantes
+**Cambios de la v2:** venta de equipo en todos los servicios de soporte y redes; nuevo enfoque "tu departamento de TI", portada con formulario, solo dos botones flotantes
 (WhatsApp y correo), servicios presentados con ilustraciones de pantallas, preguntas frecuentes, horario, sin
 animación de tachado. Referencias: SmartSites, Integrass, CUU Apps, Netguru, Capital Numbers, Newemage.
 
@@ -25,10 +25,12 @@ escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una apli
    con respaldo en la nube.
 2. **Automatización.** Flujos con n8n, scripts y programas que corren procesos a ciertas horas, extracción de datos
    de PDF y documentos, integraciones entre sistemas.
-3. **Soporte técnico.** Todo lo que falla en una computadora: reparación, mantenimiento, impresoras, usuarios,
-   respaldos. En sitio en Juárez y remoto. Soporte después de la entrega por contrato.
+3. **Soporte técnico y equipo.** Todo lo que falla en una computadora: reparación, mantenimiento, impresoras,
+   usuarios, respaldos. En sitio en Juárez y remoto. Soporte después de la entrega por contrato. **Venta** de
+   computadoras, laptops, impresoras y accesorios, entregados configurados.
 4. **Redes e infraestructura.** Cableado estructurado, cámaras CCTV, switches, routers, access points, control de
-   acceso. Venta e instalación, o revisión y configuración de lo que el cliente ya tiene.
+   acceso. **Venta**, instalación y configuración del equipo, o revisión y configuración de lo que el cliente ya
+   tiene.
 
 ## Por qué nosotros (solo cosas ciertas)
 
