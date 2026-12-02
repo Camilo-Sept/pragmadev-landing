@@ -1,0 +1,7 @@
+# Cloudflare Pages: la URL de prueba (*.pages.dev) no se indexa en Google; solo pragmadev.com.mx.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+# Archivos con nombre único (CSS, JS, imágenes procesadas): caché larga.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable

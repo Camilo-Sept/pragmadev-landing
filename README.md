@@ -11,8 +11,13 @@ npm run dev      # http://localhost:4321
 npm run build    # genera dist/
 ```
 
-Variables (ver `.env.example`): `PUBLIC_WHATSAPP_NUMBER` y `PUBLIC_COTIZADOR_URL`. En Vercel se ponen en
-Settings → Environment Variables.
+Variables (ver `.env.example`): `PUBLIC_WHATSAPP_NUMBER` y `PUBLIC_COTIZADOR_URL`.
+
+## Hospedaje: Cloudflare Pages
+
+- Build command: `npm run build` · Output directory: `dist` · Variable `NODE_VERSION=22`.
+- `public/_headers`: noindex para `*.pages.dev` y caché larga de `/_astro/*`.
+- `public/_redirects`: `www` → `pragmadev.com.mx`.
 
 ## Dónde está cada cosa
 

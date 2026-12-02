@@ -21,7 +21,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ### Cierre
 19. **Revisión final** en celular y velocidad (menos de 3 s) y las 10 pruebas del PRD.
-20. **Conectar el dominio pragmadev.com.mx** y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
+20. **Mudar a Cloudflare Pages y conectar pragmadev.com.mx** (decidido 1 dic 2026: Cloudflare Pages gratis por uso comercial). Dominio en GoDaddy (cuenta de Ernesto). Cuidar los registros de correo (MX) al mover los DNS.
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
