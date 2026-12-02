@@ -5,7 +5,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-_(nada: PRD v2 y este backlog por aprobar)_
+- Sprint 4: diseño del rediseño en el canvas (26) con textos nuevos (27) y sección de experiencia (35).
 
 ## Por hacer
 
@@ -17,6 +17,7 @@ _(nada: PRD v2 y este backlog por aprobar)_
 30. **Dos botones flotantes** (WhatsApp y correo) y quitar los demás botones de WhatsApp de la página.
 31. **Servicios en tarjetas con ilustración** de pantalla (laptop/celular) en nuestros colores; 4 servicios del PRD v2.
 32. **Problemas comunes sin animación de tachado**, legibles en celular y escritorio.
+35. **Sección de experiencia** con los proyectos reales, sin nombres de empresa (subió del post-MVP, 1 dic 2026).
 33. **Preguntas frecuentes + horario** (tiempos, pagos, factura, soporte, visitas, lunes a sábado 8–18).
 
 ### Contacto
@@ -40,7 +41,6 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ### Después del MVP
 34. **Agendar citas en línea** (citas de Google Calendar u otra opción gratuita) enlazado desde el formulario.
-35. **Sección de experiencia** con proyectos reales de PragmaDev (seminario, puntos de venta) con permiso.
 21. Medir visitas y clics a WhatsApp/formulario (analítica respetuosa de la privacidad).
 22. Pasar el formulario a **n8n** (correo + WhatsApp + registro en hoja). Primer proyecto de aprendizaje de n8n.
 23. Agente de IA en WhatsApp para preguntas frecuentes y agendar la llamada de diagnóstico.
@@ -51,6 +51,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
+- PRD v2 y backlog del rediseño aprobados (1 dic 2026).
 - PRD v1 aprobado (29 nov 2026). Backlog aprobado (29 nov 2026).
 - Sprint 1: skills de diseño (frontend-design + taste-skill), logo para web en `brand/`, tres propuestas de hero y dirección "D · La mezcla". Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X
 - Sprint 2: proyecto Astro, portada + menú + botón flotante, sección de servicios. https://pragmadev-landing.vercel.app

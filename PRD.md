@@ -1,6 +1,6 @@
 # PRD — Landing de PragmaDev
 
-**Versión:** 2 (borrador para aprobación) · **Fecha:** 1 dic 2026 · **Dueños:** Camilo y Ernesto
+**Versión:** 2 (aprobada el 1 dic 2026) · **Fecha:** 1 dic 2026 · **Dueños:** Camilo y Ernesto
 **Cambios de la v2:** venta de equipo en todos los servicios de soporte y redes; nuevo enfoque "tu departamento de TI", portada con formulario, solo dos botones flotantes
 (WhatsApp y correo), servicios presentados con ilustraciones de pantallas, preguntas frecuentes, horario, sin
 animación de tachado. Referencias: SmartSites, Integrass, CUU Apps, Netguru, Capital Numbers, Newemage.
@@ -53,6 +53,7 @@ escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una apli
 - Ver problemas comunes de negocio y su solución, **sin animación de tachado**, legibles en celular y escritorio.
 - Ver cómo trabajamos: problema → diagnóstico sin costo → propuesta → entregas por etapas.
 - Leer quiénes somos y por qué elegirnos.
+- Ver **experiencia real**: proyectos hechos por Camilo y Ernesto, descritos sin nombre de empresa ni datos de clientes.
 - Leer **preguntas frecuentes**: tiempos, forma de pago (anticipo y pagos por etapas; licencias), facturación,
   soporte después de entregar, visitas en sitio, horario.
 - Escribirnos con **dos botones flotantes**: WhatsApp y correo. Son los únicos botones de contacto fijos; no hay
@@ -93,7 +94,7 @@ escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una apli
 - Casos de clientes con nombre (se agregan con permiso). Cifras inventadas: nunca.
 - Fotos o nombres del equipo; logos de clientes.
 - Blog, tienda en línea, precios publicados, chat en vivo.
-- Mostrar cualquier sistema, código o dato de empleadores actuales o anteriores.
+- Nombres, logos, pantallas o datos de empresas donde se instalaron sistemas.
 
 ## Cómo sé que está lista
 
@@ -110,16 +111,17 @@ escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una apli
 
 ## Pendientes de confirmar
 
-- Qué proyectos se pueden mencionar como experiencia de PragmaDev (ver nota abajo).
 - Subdominio del cotizador.
 - Acceso al DNS de pragmadev.com.mx.
 - Logo en vector (se usa el reconstruido mientras tanto).
 
-**Nota de experiencia.** Proyectos que nos contaron: sistema de registro con base de datos local y respaldo en la
-nube para un seminario (1 semana), puntos de venta para restaurantes y tiendas (inventario, cortes, arqueos,
-dashboard de ventas), extracción de datos de PDF a TXT, control de accesos con app Android y fotos, registro de
-visitas con aviso por correo/WhatsApp y QR. Solo se mencionan los hechos como PragmaDev o con permiso del dueño;
-los hechos para el empleador no se mencionan.
+**Experiencia (confirmada por Camilo el 1 dic 2026: todos son trabajo propio).** Sistema de registro con base de
+datos local y respaldo diario en la nube para una organización religiosa (1 semana); puntos de venta para
+restaurantes y tiendas (inventario, cortes, arqueos, reportes de ventas); control de accesos para caseta de
+logística (app Android sin internet, fotos con lectura automática de datos, panel web de administración); registro
+de visitas con QR y aviso por correo/WhatsApp; extracción de datos de PDF a TXT con formato del cliente; inventario
+de equipo de TI en AppSheet. Se describen **sin nombre de empresa, logos ni datos**; las pantallas de la página se
+dibujan desde cero con datos ficticios.
 
 ## Notas técnicas
 
