@@ -62,7 +62,12 @@ p { margin: 0; }
 .btn-wa:hover { background: var(--green-hover); }
 .btn-wa:active { transform: scale(.98); }
 
+/* Elementos con entrada animada: ocultos solo mientras GSAP los prepara. Si algo falla, se muestran a los 2.5 s. */
+.js:not(.anim-fallback) [data-anim] { visibility: hidden; }
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); }
+
 @media (prefers-reduced-motion: reduce) {
+  .js [data-anim] { visibility: visible; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }

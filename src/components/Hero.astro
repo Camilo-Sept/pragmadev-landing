@@ -11,18 +11,18 @@ const facts = [
 ];
 ---
 <section class="hero" id="cotizar">
-  <span class="sq s1" aria-hidden="true"></span>
-  <span class="sq s2" aria-hidden="true"></span>
-  <span class="sq s3" aria-hidden="true"></span>
-  <span class="sq s4" aria-hidden="true"></span>
+  <span class="sq s1" data-hero="px" data-anim aria-hidden="true"></span>
+  <span class="sq s2" data-hero="px" data-anim aria-hidden="true"></span>
+  <span class="sq s3" data-hero="px" data-anim aria-hidden="true"></span>
+  <span class="sq s4" data-hero="px" data-anim aria-hidden="true"></span>
 
   <div class="wrap grid">
     <div class="copy">
-      <h1 class="display">El departamento de TI de tu negocio</h1>
-      <p class="lead">Desarrollamos aplicaciones, automatizamos procesos, damos soporte técnico e instalamos redes y cámaras. Un solo equipo para toda la tecnología de tu empresa, sin contratar un área de sistemas.</p>
+      <h1 class="display" data-hero="title" data-anim>El departamento de TI de tu negocio</h1>
+      <p class="lead" data-hero="lead" data-anim>Desarrollamos aplicaciones, automatizamos procesos, damos soporte técnico e instalamos redes y cámaras. Un solo equipo para toda la tecnología de tu empresa, sin contratar un área de sistemas.</p>
       <ul class="facts">
         {facts.map((f) => (
-          <li>
+          <li data-hero="fact" data-anim>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10E36A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={f.p} />
             {f.t}
           </li>
@@ -30,7 +30,7 @@ const facts = [
       </ul>
     </div>
 
-    <form class="form" data-contact-form novalidate data-wa={site.whatsappNumber} data-email={site.email}>
+    <form class="form" data-hero="form" data-anim data-contact-form novalidate data-wa={site.whatsappNumber} data-email={site.email}>
       <h2>Cuéntanos qué necesitas</h2>
       <p class="sub" data-hours-note>Te respondemos el mismo día, de lunes a sábado de 8:00 a 18:00.</p>
 
@@ -157,7 +157,8 @@ const facts = [
   .facts li { display: flex; gap: 10px; align-items: center; }
   .facts svg { flex-shrink: 0; }
 
-  .sq { position: absolute; border-radius: 6px; animation: drift 6s ease-in-out infinite; }
+  .sq { position: absolute; border-radius: 6px; }
+  .sq.floating { animation: drift 6s ease-in-out infinite; }
   .s1 { left: 3%; top: 70%; width: 22px; height: 22px; background: var(--sky); animation-delay: .5s; }
   .s2 { left: 6%; top: 80%; width: 14px; height: 14px; background: var(--green); animation-delay: 2s; }
   .s3 { left: 47%; top: 10%; width: 18px; height: 18px; background: var(--blue); animation-delay: 1s; }

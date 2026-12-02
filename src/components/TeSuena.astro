@@ -1,61 +1,46 @@
 ---
-
 const problems = [
-  { p: 'Capturo facturas a mano a diario', s: 'Una automatización las lee y llena tu Excel' },
+  { p: 'Paso horas copiando datos de PDFs a Excel', s: 'Una automatización saca los datos y llena tu Excel sola' },
   { p: 'No sé cuánto tengo en la bodega', s: 'Inventario con alertas de stock bajo' },
-  { p: 'Los clientes escriben y se pierden', s: 'Cada mensaje registrado y avisado' },
-  { p: 'La red de la oficina se cae a cada rato', s: 'Red bien instalada y soporte técnico' },
+  { p: 'La red de la oficina se cae a cada rato', s: 'Cableado y red bien instalados' },
   { p: 'Cobro con calculadora y libreta', s: 'Punto de venta con corte de caja' },
-  { p: 'No sé quién entra a mi planta', s: 'Control de visitas con gafete y reporte' },
+  { p: 'No sé quién entra a mi negocio', s: 'Cámaras y control de acceso' },
+  { p: 'Las computadoras fallan y nadie las revisa', s: 'Soporte y mantenimiento en tu negocio' },
 ];
 ---
 <section id="problemas" class="problems">
   <div class="wrap grid">
     <div class="intro">
-      <h2 class="display">¿Te suena alguno de estos problemas?</h2>
-      <p>Son los que más vemos en negocios como el tuyo, y todos tienen arreglo. Si el tuyo no está en la lista, cuéntanoslo igual.</p>
+      <h2 class="display">¿Te pasa algo de esto?</h2>
+      <p>Son los problemas que más vemos en negocios sin área de sistemas. Todos tienen solución.</p>
       <a class="cta" href="#cotizar">Cuéntanos el tuyo</a>
     </div>
-    <ul class="list" data-reveal>
-      {problems.map((x, i) => (
-        <li style={`--d:${i * 0.5}s`}>
-          <span class="p">{x.p}<span class="strike" aria-hidden="true"></span></span>
-          <span class="s">{x.s}</span>
+    <ul class="list">
+      {problems.map((x) => (
+        <li data-problem data-anim>
+          <span class="p">{x.p}</span>
+          <span class="s">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+            {x.s}
+          </span>
         </li>
       ))}
     </ul>
   </div>
 </section>
 
-<script>
-  const list = document.querySelector('[data-reveal]');
-  if (list && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) { list.classList.add('on'); io.disconnect(); }
-    }, { threshold: 0.15 });
-    io.observe(list);
-  } else if (list) { list.classList.add('on'); }
-</script>
-
 <style>
-  .problems { background: var(--night-2); border-top: 1px solid var(--line); padding: clamp(64px, 9vw, 112px) 0; }
-  .grid { display: flex; flex-wrap: wrap; gap: 56px 64px; align-items: flex-start; }
-  .intro { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
-  h2 { font-size: clamp(24px, 2.6vw, 34px); }
-  .intro p { color: var(--text-2); font-size: 19px; max-width: 26em; }
-  .cta { align-self: flex-start; margin-top: 8px; font-size: 17px; font-weight: 700; color: var(--green); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .problems { padding: clamp(64px, 9vw, 112px) 0; }
+  .grid { display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start; }
+  .intro { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+  h2 { font-size: clamp(24px, 2.6vw, 32px); }
+  .intro p { color: var(--text-2); max-width: 26em; }
+  .cta { align-self: flex-start; margin-top: 6px; font-size: 17px; font-weight: 700; color: var(--green); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
   .cta:hover { text-decoration: underline; text-underline-offset: 4px; }
-  .list { flex: 1 1 560px; min-width: 0; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
-  li { padding: 22px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; }
-  .p { position: relative; align-self: flex-start; font-size: 20px; color: #A9B9DA; }
-  .strike { position: absolute; left: 0; right: 0; top: 52%; height: 2px; background: var(--green); transform-origin: left; transform: scaleX(1); }
-  :global(.js) .strike { transform: scaleX(0); }
-  .on .strike { animation: strike 2.4s ease-out forwards; animation-delay: var(--d); }
-  .s { font-size: 16px; font-weight: 600; color: var(--green); }
-  :global(.js) .s { opacity: 0; }
-  .on .s { animation: show 2.4s ease-out forwards; animation-delay: var(--d); }
-  @keyframes strike { 0%, 20% { transform: scaleX(0); } 60%, 100% { transform: scaleX(1); } }
-  @keyframes show { 0%, 50% { opacity: 0; transform: translateX(-8px); } 85%, 100% { opacity: 1; transform: none; } }
-  @media (prefers-reduced-motion: reduce) { :global(.js) .strike { transform: scaleX(1); } :global(.js) .s { opacity: 1; } }
-  @media (max-width: 640px) { .list { grid-template-columns: 1fr; } .cta { width: 100%; justify-content: center; } }
+  .list { flex: 2 1 640px; min-width: 0; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+  li { padding: 20px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+  .p { font-size: 19px; color: #DCE5F7; }
+  .s { font-size: 16px; font-weight: 600; color: var(--green); display: flex; gap: 8px; align-items: center; }
+  .s svg { flex-shrink: 0; }
+  @media (max-width: 640px) { .list { grid-template-columns: 1fr; } }
 </style>

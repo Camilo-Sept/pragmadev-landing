@@ -5,16 +5,11 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-- Sprint 5: portada con formulario (28), menú con submenú (29) y dos botones flotantes (30) publicados; esperando tu prueba.
+- Sprint 6: servicios con pantallas animadas (31), problemas sin tachado (32) y animaciones con GSAP (36) publicados; esperando tu prueba.
 
 ## Por hacer
 
 ### Rediseño (PRD v2)
-28. **Portada con formulario** (construir lo aprobado): enviar por WhatsApp (sin servidor) o por correo.
-29. **Menú con submenú de servicios + botón Cotizar**, también en celular.
-30. **Dos botones flotantes** (WhatsApp y correo) y quitar los demás botones de WhatsApp de la página.
-31. **Servicios en tarjetas con ilustración** de pantalla (laptop/celular) en nuestros colores; 4 servicios del PRD v2.
-32. **Problemas comunes sin animación de tachado**, legibles en celular y escritorio.
 35. **Sección de experiencia** con los proyectos reales, sin nombres de empresa (subió del post-MVP, 1 dic 2026).
 33. **Preguntas frecuentes + horario** (tiempos, pagos, factura, soporte, visitas, lunes a sábado 8–18).
 
@@ -49,6 +44,8 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
+- Sprint 6: servicios en tarjetas con pantallas animadas (31), problemas sin tachado (32), animaciones con GSAP: entrada de portada, tarjetas y pasos al hacer scroll, línea de Cómo trabajamos (36, nueva). Skills nuevas: gsap-animaciones y animaciones-emil.
+- Sprint 5: portada con formulario por WhatsApp o correo (28), menú con submenú (29), dos botones flotantes con texto (30).
 - PRD v2 y backlog del rediseño aprobados (1 dic 2026).
 - Sprint 4: diseño del rediseño aprobado en el canvas (página "Rediseño (dic 2026)"): portada "El departamento de TI de tu negocio" con formulario, menú con submenú, servicios con pantallas animadas, experiencia, cómo trabajamos y por qué nosotros con íconos, preguntas frecuentes, dos botones flotantes con texto (26 y 27). Las respuestas de las preguntas frecuentes se redactan al construir la tarea 33.
 - PRD v1 aprobado (29 nov 2026). Backlog aprobado (29 nov 2026).

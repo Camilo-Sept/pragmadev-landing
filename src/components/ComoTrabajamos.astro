@@ -1,52 +1,57 @@
 ---
-
 const steps = [
-  { t: 'Nos cuentas tu problema', d: 'Por WhatsApp o con el formulario, con tus palabras. No necesitas saber de tecnología.' },
-  { t: 'Diagnóstico sin costo', d: 'Una llamada de unos 20 minutos para entender qué pasa y qué te conviene. Sin compromiso.' },
-  { t: 'Propuesta clara', d: 'Qué incluye, cuánto cuesta y cuándo queda listo, por escrito y sin letras chiquitas.' },
-  { t: 'Entregas por etapas', d: 'Ves avances desde las primeras semanas y pruebas cada parte antes de seguir con la siguiente.' },
+  { t: 'Nos cuentas qué pasa', d: 'Por WhatsApp, correo o el formulario, con tus palabras. No necesitas saber de tecnología.', bg: '#0464E9', ink: '#FFFFFF',
+    p: '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/>' },
+  { t: 'Diagnóstico sin costo', d: 'Revisamos tu caso por llamada o en tu negocio y te decimos qué te conviene.', bg: '#0291F5', ink: '#FFFFFF',
+    p: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/>' },
+  { t: 'Propuesta por escrito', d: 'Qué incluye, cuánto cuesta y cuándo queda listo, sin letras chiquitas.', bg: '#00C2E8', ink: '#03173A',
+    p: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>' },
+  { t: 'Entrega y soporte', d: 'Entregamos por etapas para que pruebes cada parte, y seguimos contigo después.', bg: '#10E36A', ink: '#03173A',
+    p: '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>' },
 ];
 ---
 <section id="como-trabajamos" class="how">
   <div class="wrap">
-    <h2 class="display">Cómo trabajamos contigo</h2>
-    <ol class="steps">
-      {steps.map((s, i) => (
-        <li>
-          <span class="n" aria-hidden="true">{i + 1}</span>
-          <h3>{s.t}</h3>
-          <p>{s.d}</p>
-        </li>
-      ))}
-    </ol>
+    <h2 class="display">Cómo trabajamos</h2>
+    <div class="steps-wrap">
+      <span class="track" aria-hidden="true"><i data-track></i></span>
+      <ol class="steps">
+        {steps.map((s, i) => (
+          <li data-step data-anim>
+            <span class="ico" style={`background:${s.bg}`}>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke={s.ink} stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={s.p} />
+            </span>
+            <span class="step">Paso {i + 1}</span>
+            <h3>{s.t}</h3>
+            <p>{s.d}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
     <a class="cta" href="#cotizar">Pide tu diagnóstico sin costo</a>
   </div>
 </section>
 
 <style>
-  .how { padding: clamp(64px, 9vw, 112px) 0; }
-  h2 { font-size: clamp(24px, 2.6vw, 34px); margin-bottom: 48px; }
-  .steps { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: none; }
-  li { position: relative; display: flex; flex-direction: column; gap: 12px; padding-top: 72px; }
-  li::before { content: ''; position: absolute; top: 26px; left: 56px; right: -32px; height: 2px; background: linear-gradient(90deg, var(--blue), var(--green)); opacity: .5; }
-  li:last-child::before { display: none; }
-  .n {
-    position: absolute; top: 0; left: 0; width: 54px; height: 54px; border-radius: 14px;
-    background: var(--night-3); border: 1.5px solid var(--line);
-    font-family: var(--display); font-weight: 700; font-size: 22px; color: var(--green);
-    display: flex; align-items: center; justify-content: center;
-  }
-  h3 { font-size: 22px; line-height: 1.25; }
-  li p { color: var(--text-2); font-size: 17px; }
-  .cta { display: inline-flex; align-items: center; background: var(--green); color: var(--night); font-weight: 700; font-size: 17px; text-decoration: none; padding: 15px 24px; border-radius: 12px; min-height: 52px; box-sizing: border-box; }
+  .how { padding: clamp(64px, 9vw, 112px) 0; border-top: 1px solid var(--line); }
+  h2 { font-size: clamp(24px, 2.6vw, 32px); margin-bottom: 48px; }
+  .steps-wrap { position: relative; margin-bottom: 48px; }
+  .track { position: absolute; top: 26px; left: 26px; right: 12%; height: 2px; background: var(--line); overflow: hidden; }
+  .track i { position: absolute; inset: 0; background: linear-gradient(90deg, var(--blue), var(--sky), var(--green)); transform-origin: left; }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; position: relative; }
+  li { display: flex; flex-direction: column; gap: 10px; }
+  .ico { width: 54px; height: 54px; border-radius: 14px; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 6px var(--night); }
+  .step { font-size: 14px; color: var(--text-3); margin-top: 8px; }
+  h3 { font-size: 21px; line-height: 1.25; }
+  li p { color: var(--text-2); font-size: 16px; }
+  .cta { display: inline-flex; align-items: center; background: var(--green); color: var(--night); font-weight: 700; font-size: 17px; text-decoration: none; padding: 15px 24px; border-radius: 12px; min-height: 52px; box-sizing: border-box; transition: background .15s ease; }
   .cta:hover { background: var(--green-hover); }
   @media (max-width: 960px) {
     .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    li::before { display: none; }
+    .track { display: none; }
   }
   @media (max-width: 560px) {
     .steps { grid-template-columns: 1fr; gap: 28px; }
-    li { padding-top: 0; padding-left: 72px; min-height: 54px; }
     .cta { width: 100%; justify-content: center; }
   }
 </style>
