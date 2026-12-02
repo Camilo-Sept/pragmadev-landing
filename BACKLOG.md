@@ -19,6 +19,10 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 ### Cierre
 19. **Revisión final** en celular y velocidad (menos de 3 s) y las 10 pruebas del PRD.
 20. **Mudar a Cloudflare Pages y conectar pragmadev.com.mx** (decidido 1 dic 2026: Cloudflare Pages gratis por uso comercial). Dominio en GoDaddy (cuenta de Ernesto). Cuidar los registros de correo (MX) al mover los DNS.
+    - ✅ Proyecto en Cloudflare Pages conectado al repo (rama main, Astro, NODE_VERSION=22): https://pragmadev-landing.pages.dev (con noindex).
+    - ✅ Zona pragmadev.com.mx agregada (plan Free). Registros del correo de GoDaddy importados y en "DNS only": MX → mail (107.180.112.172), SPF, DMARC, autodiscover, cpanel/webdisk/whm.
+    - ⏳ Ernesto cambia en GoDaddy los nameservers a `emily.ns.cloudflare.com` y `fattouche.ns.cloudflare.com` (quitar ns17/ns18.domaincontrol.com).
+    - ⏳ Cuando la zona quede activa: agregar pragmadev.com.mx y www como dominios propios del proyecto, probar correo, y desconectar Vercel.
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
