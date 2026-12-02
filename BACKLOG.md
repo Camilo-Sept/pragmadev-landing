@@ -5,13 +5,11 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-- Sprint 6: servicios con pantallas animadas (31), problemas sin tachado (32) y animaciones con GSAP (36) publicados; esperando tu prueba.
+- Sprint 7: experiencia (35), Nosotros + por qué trabajar con nosotros, preguntas frecuentes con horario (33) publicados; esperando tu prueba.
 
 ## Por hacer
 
 ### Rediseño (PRD v2)
-35. **Sección de experiencia** con los proyectos reales, sin nombres de empresa (subió del post-MVP, 1 dic 2026).
-33. **Preguntas frecuentes + horario** (tiempos, pagos, factura, soporte, visitas, lunes a sábado 8–18).
 
 ### Contacto
 10. **Envío por correo**: función serverless + Resend + anti-spam; llega a ventas@pragmadev.com.mx. Necesita cuenta de Resend y acceso al DNS.
@@ -42,6 +40,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
+- Sprint 7: sección de experiencia con 6 proyectos reales sin nombres (35), Nosotros reescrito con logo animado y las 6 razones con íconos, preguntas frecuentes con horario y datos estructurados para Google (33), menú con Experiencia y Preguntas, horario en el pie. "T.I." con puntos.
 - Sprint 6: servicios en tarjetas con pantallas animadas (31), problemas sin tachado (32), animaciones con GSAP: entrada de portada, tarjetas y pasos al hacer scroll, línea de Cómo trabajamos (36, nueva). Skills nuevas: gsap-animaciones y animaciones-emil. Las pantallas de flujo n8n (13) y punto de venta (15) quedaron dentro de las tarjetas de servicios. Ajuste tras tu prueba: animaciones más lentas y logo de "Nosotros" con cuadritos animados que entran a la P.
 - Sprint 5: portada con formulario por WhatsApp o correo (28), menú con submenú (29), dos botones flotantes con texto (30).
 - PRD v2 y backlog del rediseño aprobados (1 dic 2026).

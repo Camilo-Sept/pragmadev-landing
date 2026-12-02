@@ -34,8 +34,10 @@ import { site, services, serviceIcons } from '../data/site';
           </div>
         </div>
       </div>
+      <a href="#experiencia" class="link">Experiencia</a>
       <a href="#como-trabajamos" class="link">Cómo trabajamos</a>
       <a href="#nosotros" class="link">Nosotros</a>
+      <a href="#preguntas" class="link">Preguntas</a>
       <a href={site.cotizadorUrl} class="link team">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
         Acceso equipo
@@ -86,7 +88,7 @@ import { site, services, serviceIcons } from '../data/site';
   .header { position: sticky; top: 0; z-index: 40; background: #03173A; border-bottom: 1px solid var(--line); }
   .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
   .brand img { height: 30px; width: auto; }
-  .nav { display: flex; align-items: center; gap: 28px; font-size: 16px; margin-left: auto; }
+  .nav { display: flex; align-items: center; gap: 24px; font-size: 16px; margin-left: auto; }
   .link { text-decoration: none; color: #B9C8E6; background: none; border: 0; font: inherit; cursor: pointer; padding: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
   .link:hover, .open > .dd-btn { color: #fff; }
   .dd-btn svg { transition: transform .2s ease; }
@@ -102,7 +104,7 @@ import { site, services, serviceIcons } from '../data/site';
   /* Submenú de servicios */
   .panel { position: fixed; left: 0; right: 0; top: 76px; background: var(--night-2); border-bottom: 1px solid var(--line); box-shadow: 0 30px 60px rgba(0,0,0,.4); visibility: hidden; opacity: 0; transform: translateY(-6px); transition: opacity .18s ease, transform .18s ease, visibility .18s; }
   .dd.open .panel { visibility: visible; opacity: 1; transform: none; }
-  @media (hover: hover) and (min-width: 961px) {
+  @media (hover: hover) and (min-width: 1121px) {
     .dd:hover .panel, .dd:focus-within .panel { visibility: visible; opacity: 1; transform: none; }
   }
   .panel-grid { padding-block: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) 280px; gap: 16px; }
@@ -116,7 +118,7 @@ import { site, services, serviceIcons } from '../data/site';
   .diag span { font-size: 15px; color: var(--text-2); }
   .diag-btn { margin-top: auto; background: var(--green); color: var(--night); text-decoration: none; font-weight: 700; padding: 12px 16px; border-radius: 10px; text-align: center; }
 
-  @media (max-width: 960px) {
+  @media (max-width: 1120px) {
     .brand img { height: 24px; }
     .burger { display: inline-flex; }
     .nav {

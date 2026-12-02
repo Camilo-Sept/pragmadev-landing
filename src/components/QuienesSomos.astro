@@ -19,18 +19,28 @@ const squares = [
   { img: sq4, l: 3.33, t: 62.23, w: 5.7, order: 5 },
   { img: sq6, l: 0, t: 71.86, w: 5.8, order: 6 },
 ];
+
+const reasons = [
+  { t: 'Hablas con quien hace el trabajo', d: 'Sin intermediarios ni vendedores. Los ingenieros que te atienden son los que resuelven.',
+    p: '<circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3 6"/>' },
+  { t: 'Respuesta el mismo día', d: 'De lunes a sábado, de 8:00 a 18:00. Si es domingo, te buscamos el lunes a primera hora.',
+    p: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>' },
+  { t: 'Vamos a tu negocio', d: 'En Ciudad Juárez vamos en persona. Al resto de México lo atendemos a distancia.',
+    p: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>' },
+  { t: 'Soporte después de entregar', d: 'Lo acordamos en el contrato según lo que necesites. No desaparecemos al entregar.',
+    p: '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>' },
+  { t: 'Facturamos', d: 'Todos nuestros servicios y equipo con factura.',
+    p: '<path d="M7 3h10v18l-2.5-1.6L12 21l-2.5-1.6L7 21z"/><path d="M10 8h4M10 12h4"/>' },
+  { t: 'Todo en un solo lugar', d: 'Sistema, automatización, soporte, redes y equipo con el mismo equipo de confianza.',
+    p: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>' },
+];
 ---
 <section id="nosotros" class="about">
   <div class="wrap grid">
     <div class="text">
       <h2 class="display">Un equipo de ingenieros con más de 20 años en T.I.</h2>
-      <p>PragmaDev nace en Ciudad Juárez de algo que vimos muchas veces: negocios que pierden horas con procesos a mano, sistemas que nadie entiende y equipos que fallan sin que nadie dé la cara.</p>
-      <p>Hemos hecho sistemas de control de accesos, inventarios y automatización de documentos para el sector logístico e industrial, y damos soporte a equipos y redes de oficina. Esa misma experiencia la ponemos al servicio de negocios de cualquier tamaño.</p>
-      <ul class="facts">
-        <li><strong>+20 años</strong><span>en tecnología para empresas</span></li>
-        <li><strong>Logística e industria</strong><span>sectores donde más hemos trabajado</span></li>
-        <li><strong>Ciudad Juárez</strong><span>y a distancia para todo México</span></li>
-      </ul>
+      <p>Somos ingenieros de Ciudad Juárez con más de 20 años resolviendo la tecnología de empresas: desarrollamos sistemas, automatizamos procesos, damos soporte e instalamos redes y cámaras.</p>
+      <p>En PragmaDev ponemos esa experiencia al servicio de negocios que no tienen un área de sistemas y necesitan a alguien de confianza que se encargue de todo lo de T.I.</p>
     </div>
     <div class="mark" aria-hidden="true">
       <div class="logo" data-logo>
@@ -40,25 +50,42 @@ const squares = [
         ))}
       </div>
     </div>
+
+    <div class="why">
+      <h3 class="display why-title">Por qué trabajar con nosotros</h3>
+      <ul class="reasons">
+        {reasons.map((r) => (
+          <li data-reason data-anim>
+            <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#10E36A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={r.p} /></span>
+            <strong>{r.t}</strong>
+            <span>{r.d}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
   </div>
 </section>
 
 <style>
-  .about { background: var(--night-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: clamp(64px, 9vw, 112px) 0; }
+  .about { padding: clamp(64px, 9vw, 112px) 0; border-top: 1px solid var(--line); scroll-margin-top: 76px; }
   .grid { display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center; }
   .text { flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
   h2 { font-size: clamp(24px, 2.6vw, 34px); max-width: 22ch; margin-bottom: 4px; }
   .text p { color: var(--text-2); font-size: 18px; max-width: 36em; }
-  .facts { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-  .facts li { border-top: 2px solid var(--green); padding-top: 14px; display: flex; flex-direction: column; gap: 4px; }
-  .facts strong { font-size: 22px; line-height: 1.2; }
-  .facts span { color: var(--text-3); font-size: 15px; }
+  .why { flex-basis: 100%; border-top: 1px solid var(--line); padding-top: 56px; margin-top: 8px; }
+  .why-title { font-size: clamp(20px, 2vw, 26px); margin-bottom: 36px; }
+  .reasons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 32px; }
+  .reasons li { display: flex; flex-direction: column; gap: 10px; }
+  .ico { width: 52px; height: 52px; border-radius: 14px; background: #0B2E66; display: flex; align-items: center; justify-content: center; margin-bottom: 4px; }
+  .reasons strong { font-size: 19px; line-height: 1.3; }
+  .reasons span { color: var(--text-2); font-size: 16px; }
   .mark { flex: 0 1 360px; display: flex; justify-content: center; }
   .logo { position: relative; width: 100%; max-width: 360px; aspect-ratio: 1052 / 789; filter: drop-shadow(0 20px 60px rgba(4, 100, 233, .35)); }
   .logo :global(.p) { position: absolute; inset: 0; width: 100%; height: 100%; }
   .sq { position: absolute; height: auto; will-change: transform; }
+  @media (max-width: 1000px) { .reasons { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 760px) {
-    .facts { grid-template-columns: 1fr; gap: 16px; }
+    .reasons { grid-template-columns: 1fr; gap: 28px; }
     .mark { order: -1; flex-basis: 100%; justify-content: flex-start; }
     .logo { max-width: 160px; }
   }

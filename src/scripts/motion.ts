@@ -53,6 +53,16 @@ mm.add(
       onEnter: (els) => gsap.to(els, { y: 0, autoAlpha: 1, duration: 0.9, stagger: { amount: 0.5, ease: 'sine.out' }, overwrite: true }),
     });
 
+    // 3b) Experiencia y razones: mismo tratamiento sobrio que los problemas.
+    for (const sel of ['[data-exp]', '[data-reason]']) {
+      gsap.set(sel, { y: 16, autoAlpha: 0 });
+      ScrollTrigger.batch(sel, {
+        start: 'top 88%',
+        once: true,
+        onEnter: (els) => gsap.to(els, { y: 0, autoAlpha: 1, duration: 1, stagger: { amount: 0.5, ease: 'sine.out' }, overwrite: true }),
+      });
+    }
+
     // 4) Cómo trabajamos: los pasos aparecen en orden y la línea se dibuja conforme bajas.
     gsap.set('[data-step]', { y: 20, autoAlpha: 0 });
     ScrollTrigger.batch('[data-step]', {

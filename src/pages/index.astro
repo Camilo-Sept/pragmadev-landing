@@ -6,6 +6,8 @@ import Servicios from '../components/Servicios.astro';
 import TeSuena from '../components/TeSuena.astro';
 import ComoTrabajamos from '../components/ComoTrabajamos.astro';
 import QuienesSomos from '../components/QuienesSomos.astro';
+import Experiencia from '../components/Experiencia.astro';
+import Preguntas from '../components/Preguntas.astro';
 import WhatsAppFab from '../components/WhatsAppFab.astro';
 import { site } from '../data/site';
 ---
@@ -15,13 +17,15 @@ import { site } from '../data/site';
     <Hero />
     <Servicios />
     <TeSuena />
+    <Experiencia />
     <ComoTrabajamos />
     <QuienesSomos />
-    <!-- Próximos sprints: demos y contacto -->
+    <Preguntas />
   </main>
   <footer class="foot">
     <div class="wrap row">
       <span>PragmaDev, {site.city}</span>
+      <span>{site.hours}</span>
       <a href={site.phoneHref}>{site.phone}</a>
       <a href={`mailto:${site.email}`}>{site.email}</a>
       <a href={site.cotizadorUrl}>Acceso equipo</a>
