@@ -22,6 +22,8 @@ import { site } from '../data/site';
   <footer class="foot">
     <div class="wrap row">
       <span>PragmaDev, {site.city}</span>
+      <a href={site.phoneHref}>{site.phone}</a>
+      <a href={`mailto:${site.email}`}>{site.email}</a>
       <a href={site.cotizadorUrl}>Acceso equipo</a>
     </div>
   </footer>

@@ -81,7 +81,7 @@ cotizador es una aplicación aparte para el equipo.
 ## Pendientes de confirmar
 
 - ~~Correo y dominio~~: confirmados el 1 dic 2026 (ventas@pragmadev.com.mx, pragmadev.com.mx). Falta acceso al DNS del dominio.
-- Número de WhatsApp Business (cuando exista).
+- ~~Número de WhatsApp~~: 656 826 2112 (1 dic 2026).
 - Subdominio del cotizador.
 - Logo en vector o PNG transparente (si no hay, se limpian los JPG actuales).
 

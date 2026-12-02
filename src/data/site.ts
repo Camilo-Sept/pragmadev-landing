@@ -1,12 +1,15 @@
 // Datos del sitio en un solo lugar. Lo marcado como "pendiente" se confirma con Ernesto.
 
-const whatsappNumber = (import.meta.env.PUBLIC_WHATSAPP_NUMBER ?? '').trim();
+// 52 = México + los 10 dígitos. Se puede cambiar en Vercel con PUBLIC_WHATSAPP_NUMBER.
+const whatsappNumber = (import.meta.env.PUBLIC_WHATSAPP_NUMBER || '526568262112').trim();
 
 export const site = {
   name: 'PragmaDev',
   tagline: 'Desarrollo, soporte y automatización',
   city: 'Ciudad Juárez, Chihuahua',
   email: 'ventas@pragmadev.com.mx',
+  phone: '656 826 2112',
+  phoneHref: 'tel:+526568262112',
   cotizadorUrl: import.meta.env.PUBLIC_COTIZADOR_URL || 'https://app.pragmadev.com.mx', // subdominio del cotizador: pendiente
   hasWhatsapp: whatsappNumber.length > 0,
 };

@@ -15,7 +15,6 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 9. **Formulario**: 3 campos, validación (correo **o** teléfono), sin doble envío, no pierde lo escrito si falla.
 10. **Envío por correo**: función serverless + servicio de correo + protección anti-spam; llega a
     ventas@pragmadev.com.mx.
-11. **Botones de WhatsApp** con mensaje prellenado ("Quiero una cita" / "Quiero cotizar"), botón verde en el menú y botón flotante; número configurable.
 12. **Aviso de privacidad**: borrador para que lo revisen, publicado y enlazado desde el formulario.
 
 ### Demos (todas con etiqueta "Demo · datos de ejemplo")
@@ -46,6 +45,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 - Backlog aprobado (29 nov 2026).
 - Sprint 1, tarea 1: skills de diseño buscadas con find-skills. Se usan frontend-design + taste-skill (adaptada); Impeccable descartada porque descarga un binario.
 - Sprint 1, tarea 2: logo para web en `brand/` (isotipo transparente, logo horizontal reconstruido con Syncopate Bold, favicons). Pendiente: original en vector.
+- Tarea 11: botones de WhatsApp conectados al 656 826 2112 con mensaje prellenado por botón (menú, portada, flotante, cada servicio); teléfono y correo en el pie (1 dic 2026).
 - Sprint 3: sección ¿Te suena? (6b), Cómo trabajamos (7) y Quiénes somos (8).
 - Sprint 2: proyecto Astro (tarea 4), portada + menú + botón flotante de WhatsApp (tarea 5) y sección de servicios (tarea 6). URL de prueba: https://pragmadev-landing.vercel.app
 - Sprint 1, tarea 3: tres propuestas de hero y **dirección aprobada: "D · La mezcla"** (portada con mosaico de servicios, sección ¿Te suena? con 6 problemas, demo n8n de facturas, WhatsApp muy visible con botón flotante). Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X
