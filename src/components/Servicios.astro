@@ -114,11 +114,11 @@ const order = ['desarrollo', 'automatizacion', 'soporte', 'redes'];
   .ticket i { font-style: normal; }
   .total { margin-top: auto; border-top: 1px solid #DCE6FB; padding-top: 4px; }
   .sum { position: relative; }
-  .pay { background: var(--green); border-radius: 4px; justify-content: center !important; padding: 4px; font-weight: 700; animation: press 6s var(--ease-out) infinite; }
-  .t3 { animation: tap 6s var(--ease-out) infinite; }
-  .new { animation: rowin 6s var(--ease-out) infinite; }
-  .before { animation: swapOut 6s steps(1) infinite; }
-  .after { position: absolute; right: 0; animation: swapIn 6s steps(1) infinite; }
+  .pay { background: var(--green); border-radius: 4px; justify-content: center !important; padding: 4px; font-weight: 700; animation: press 9s var(--ease-out) infinite; }
+  .t3 { animation: tap 9s var(--ease-out) infinite; }
+  .new { animation: rowin 9s var(--ease-out) infinite; }
+  .before { animation: swapOut 9s steps(1) infinite; }
+  .after { position: absolute; right: 0; animation: swapIn 9s steps(1) infinite; }
   @keyframes tap { 0%, 18% { background: #DCE6FB; transform: none; } 22% { background: #B7CCF6; transform: scale(.94); } 28%, 100% { background: #DCE6FB; transform: none; } }
   @keyframes rowin { 0%, 24% { opacity: 0; transform: translateY(-4px); } 32%, 88% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
   @keyframes swapOut { 0%, 27% { opacity: 1; } 28%, 95% { opacity: 0; } 96%, 100% { opacity: 1; } }
@@ -127,14 +127,14 @@ const order = ['desarrollo', 'automatizacion', 'soporte', 'redes'];
 
   /* Flujo: cada paso se enciende y la línea lleva el dato al siguiente */
   .flow { display: flex; align-items: center; width: 100%; max-width: 470px; font-size: 12px; }
-  .node { flex: 1 1 0; min-width: 0; border-radius: 10px; padding: 12px 8px; text-align: center; color: #fff; animation: glow 4s ease-in-out infinite; }
+  .node { flex: 1 1 0; min-width: 0; border-radius: 10px; padding: 12px 8px; text-align: center; color: #fff; animation: glow 6.5s ease-in-out infinite; }
   .n1 { background: #fff; color: var(--night); }
-  .n2 { background: var(--blue); animation-delay: 1s; }
-  .n3 { background: var(--sky); animation-delay: 2s; }
-  .n4 { background: var(--green); color: var(--night); font-weight: 700; animation-delay: 3s; }
+  .n2 { background: var(--blue); animation-delay: 1.6s; }
+  .n3 { background: var(--sky); animation-delay: 3.2s; }
+  .n4 { background: var(--green); color: var(--night); font-weight: 700; animation-delay: 4.8s; }
   .wire { flex: 0 0 18px; height: 2px; background: #1C4C70; position: relative; overflow: hidden; }
-  .wire i { position: absolute; inset: 0; background: var(--green); transform-origin: left; transform: scaleX(0); animation: run 4s linear infinite; }
-  .w1 i { animation-delay: .5s; } .w2 i { animation-delay: 1.5s; } .w3 i { animation-delay: 2.5s; }
+  .wire i { position: absolute; inset: 0; background: var(--green); transform-origin: left; transform: scaleX(0); animation: run 6.5s linear infinite; }
+  .w1 i { animation-delay: .8s; } .w2 i { animation-delay: 2.4s; } .w3 i { animation-delay: 4s; }
   @keyframes glow { 0%, 6% { box-shadow: 0 0 0 0 rgba(16, 227, 106, 0); } 12%, 24% { box-shadow: 0 0 0 4px rgba(16, 227, 106, .55); } 36%, 100% { box-shadow: 0 0 0 0 rgba(16, 227, 106, 0); } }
   @keyframes run { 0% { transform: scaleX(0); opacity: 1; } 12% { transform: scaleX(1); opacity: 1; } 25%, 100% { transform: scaleX(1); opacity: 0; } }
 
@@ -146,8 +146,8 @@ const order = ['desarrollo', 'automatizacion', 'soporte', 'redes'];
   .tickets em { font-style: normal; font-weight: 700; color: var(--blue); }
   .tickets .done { color: #0A7A3C; }
   .swap { position: relative; display: inline-block; min-width: 58px; text-align: right; }
-  .swap .a { animation: swapOut 5s steps(1) infinite; }
-  .swap .b { position: absolute; right: 0; top: 0; animation: swapIn 5s steps(1) infinite; }
+  .swap .a { animation: swapOut 7s steps(1) infinite; }
+  .swap .b { position: absolute; right: 0; top: 0; animation: swapIn 7s steps(1) infinite; }
   .mini-laptop { width: 120px; }
   .lid { height: 80px; background: #1A2740; border-radius: 8px 8px 0 0; padding: 6px; box-sizing: border-box; }
   .lid::after { content: ''; display: block; height: 100%; border-radius: 4px 4px 0 0; background: linear-gradient(135deg, var(--blue), var(--green)); }
@@ -158,8 +158,8 @@ const order = ['desarrollo', 'automatizacion', 'soporte', 'redes'];
   .cam { height: 72px; border-radius: 6px; background: #1C2C45; padding: 6px; box-sizing: border-box; display: flex; justify-content: space-between; position: relative; overflow: hidden; }
   .live { color: var(--green); }
   .rec { color: #FF6B6B; display: inline-flex; align-items: center; gap: 4px; height: 12px; }
-  .rec i { width: 6px; height: 6px; border-radius: 50%; background: #FF6B6B; animation: blink 1.4s steps(1) infinite; }
-  .scan { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: rgba(16, 227, 106, .5); animation: scan 3s linear infinite; }
+  .rec i { width: 6px; height: 6px; border-radius: 50%; background: #FF6B6B; animation: blink 1.8s steps(1) infinite; }
+  .scan { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: rgba(16, 227, 106, .5); animation: scan 4.5s linear infinite; }
   @keyframes blink { 50% { opacity: .2; } }
   @keyframes scan { to { transform: translateY(72px); } }
 

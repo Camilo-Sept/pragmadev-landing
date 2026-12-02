@@ -42,7 +42,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
-- Sprint 6: servicios en tarjetas con pantallas animadas (31), problemas sin tachado (32), animaciones con GSAP: entrada de portada, tarjetas y pasos al hacer scroll, línea de Cómo trabajamos (36, nueva). Skills nuevas: gsap-animaciones y animaciones-emil. Las pantallas de flujo n8n (13) y punto de venta (15) quedaron dentro de las tarjetas de servicios.
+- Sprint 6: servicios en tarjetas con pantallas animadas (31), problemas sin tachado (32), animaciones con GSAP: entrada de portada, tarjetas y pasos al hacer scroll, línea de Cómo trabajamos (36, nueva). Skills nuevas: gsap-animaciones y animaciones-emil. Las pantallas de flujo n8n (13) y punto de venta (15) quedaron dentro de las tarjetas de servicios. Ajuste tras tu prueba: animaciones más lentas y logo de "Nosotros" con cuadritos animados que entran a la P.
 - Sprint 5: portada con formulario por WhatsApp o correo (28), menú con submenú (29), dos botones flotantes con texto (30).
 - PRD v2 y backlog del rediseño aprobados (1 dic 2026).
 - Sprint 4: diseño del rediseño aprobado en el canvas (página "Rediseño (dic 2026)"): portada "El departamento de TI de tu negocio" con formulario, menú con submenú, servicios con pantallas animadas, experiencia, cómo trabajamos y por qué nosotros con íconos, preguntas frecuentes, dos botones flotantes con texto (26 y 27). Las respuestas de las preguntas frecuentes se redactan al construir la tarea 33.
