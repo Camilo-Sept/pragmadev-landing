@@ -5,7 +5,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-- Sprint 7: experiencia (35), Nosotros + por qué trabajar con nosotros, preguntas frecuentes con horario (33) publicados; esperando tu prueba.
+- Sprint 8: aviso de privacidad (12), SEO e imagen para compartir (18) publicados; esperando tu prueba y los datos del responsable para el aviso.
 
 ## Por hacer
 
@@ -13,7 +13,6 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ### Contacto
 10. **Envío por correo**: función serverless + Resend + anti-spam; llega a ventas@pragmadev.com.mx. Necesita cuenta de Resend y acceso al DNS.
-12. **Aviso de privacidad**: borrador para que lo revisen, publicado y enlazado desde el formulario.
 
 ### Ilustraciones de pantallas (antes "demos"; marcadas "Ejemplo", datos ficticios)
 14. **Inventario.**
@@ -21,7 +20,6 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 17. **Dashboard de ventas de restaurante.**
 
 ### Cierre
-18. **SEO básico**: título, descripción, imagen para compartir en WhatsApp/Facebook.
 19. **Revisión final** en celular y velocidad (menos de 3 s) y las 10 pruebas del PRD.
 20. **Conectar el dominio pragmadev.com.mx** y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
 
@@ -29,6 +27,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
 
 ### Después del MVP
+37. **Perfil de Empresa en Google** y **Search Console** (ver docs/SEO.md). Lo hacen Camilo y Ernesto; Claude guía.
 34. **Agendar citas en línea** (citas de Google Calendar u otra opción gratuita) enlazado desde el formulario.
 21. Medir visitas y clics a WhatsApp/formulario (analítica respetuosa de la privacidad).
 22. Pasar el formulario a **n8n** (correo + WhatsApp + registro en hoja). Primer proyecto de aprendizaje de n8n.
@@ -40,6 +39,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
+- Sprint 8: aviso de privacidad conforme a la LFPDPPP 2025 (12, falta nombre legal y domicilio), SEO según Google Search Central: título local, canónica, sitemap, robots, datos estructurados ProfessionalService y FAQPage, imagen para compartir, noindex en la URL de prueba (18). Guía en docs/SEO.md.
 - Sprint 7: sección de experiencia con 6 proyectos reales sin nombres (35), Nosotros reescrito con logo animado y las 6 razones con íconos, preguntas frecuentes con horario y datos estructurados para Google (33), menú con Experiencia y Preguntas, horario en el pie. "T.I." con puntos.
 - Sprint 6: servicios en tarjetas con pantallas animadas (31), problemas sin tachado (32), animaciones con GSAP: entrada de portada, tarjetas y pasos al hacer scroll, línea de Cómo trabajamos (36, nueva). Skills nuevas: gsap-animaciones y animaciones-emil. Las pantallas de flujo n8n (13) y punto de venta (15) quedaron dentro de las tarjetas de servicios. Ajuste tras tu prueba: animaciones más lentas y logo de "Nosotros" con cuadritos animados que entran a la P.
 - Sprint 5: portada con formulario por WhatsApp o correo (28), menú con submenú (29), dos botones flotantes con texto (30).

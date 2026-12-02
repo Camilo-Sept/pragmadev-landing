@@ -1,11 +1,48 @@
 ---
 import '../styles/global.css';
-import { site } from '../data/site';
+import { site, services } from '../data/site';
 
+// SEO siguiendo los lineamientos de Google Search Central:
+// título y descripción únicos por página, URL canónica, Open Graph para compartir,
+// y datos estructurados de empresa local (ProfessionalService) solo en la portada.
 const {
-  title = `${site.name}: el departamento de T.I. de tu negocio`,
-  description = 'Desarrollo de aplicaciones, automatización, soporte técnico, redes y cámaras para negocios en Ciudad Juárez y todo México. Más de 20 años en T.I.',
+  title = 'PragmaDev | Desarrollo de software, soporte técnico y redes en Ciudad Juárez',
+  description = 'El departamento de T.I. de tu negocio: aplicaciones a la medida, automatización, soporte técnico, redes y cámaras en Ciudad Juárez y todo México. Respuesta el mismo día.',
+  localBusiness = false,
+  noindex = false,
 } = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL('/og.png', Astro.site).href;
+
+const business = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  '@id': `${Astro.site}#empresa`,
+  name: site.name,
+  slogan: 'El departamento de T.I. de tu negocio',
+  description,
+  url: Astro.site?.href,
+  logo: new URL('/icon-512.png', Astro.site).href,
+  image: ogImage,
+  telephone: '+52 656 826 2112',
+  email: site.email,
+  priceRange: '$$',
+  address: { '@type': 'PostalAddress', addressLocality: 'Ciudad Juárez', addressRegion: 'Chihuahua', addressCountry: 'MX' },
+  areaServed: [{ '@type': 'City', name: 'Ciudad Juárez' }, { '@type': 'Country', name: 'México' }],
+  openingHoursSpecification: [{
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    opens: '08:00',
+    closes: '18:00',
+  }],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Servicios de T.I.',
+    itemListElement: services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.name, description: s.pitch } })),
+  },
+  knowsLanguage: 'es-MX',
+};
 ---
 <!doctype html>
 <html lang="es-MX">
@@ -15,13 +52,27 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#03173A" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Al compartir el enlace (WhatsApp, Facebook, LinkedIn, X) -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PragmaDev" />
+    <meta property="og:url" content={canonical} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="PragmaDev: el departamento de T.I. de tu negocio" />
     <meta property="og:locale" content="es_MX" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    {localBusiness && <script type="application/ld+json" set:html={JSON.stringify(business)} />}
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>

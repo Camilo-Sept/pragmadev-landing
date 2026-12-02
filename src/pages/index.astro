@@ -11,7 +11,7 @@ import Preguntas from '../components/Preguntas.astro';
 import WhatsAppFab from '../components/WhatsAppFab.astro';
 import { site } from '../data/site';
 ---
-<Base>
+<Base localBusiness>
   <Header />
   <main id="contenido">
     <Hero />
@@ -28,6 +28,7 @@ import { site } from '../data/site';
       <span>{site.hours}</span>
       <a href={site.phoneHref}>{site.phone}</a>
       <a href={`mailto:${site.email}`}>{site.email}</a>
+      <a href="/aviso-de-privacidad">Aviso de privacidad</a>
       <a href={site.cotizadorUrl}>Acceso equipo</a>
     </div>
   </footer>

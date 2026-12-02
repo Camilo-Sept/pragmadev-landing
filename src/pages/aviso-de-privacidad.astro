@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import WhatsAppFab from '../components/WhatsAppFab.astro';
+import { site } from '../data/site';
+
+// BORRADOR para revisión de PragmaDev. Los datos entre corchetes deben completarse
+// (nombre legal del responsable y domicilio). Basado en la LFPDPPP publicada en el DOF el 20 de marzo de 2025
+// (arts. 7, 15, 16, 28, 31 y 34). No sustituye la revisión de un abogado.
+const updated = '1 de diciembre de 2026';
+const responsable = '[NOMBRE O RAZÓN SOCIAL DEL RESPONSABLE]';
+const domicilio = '[CALLE, NÚMERO, COLONIA, C.P.], Ciudad Juárez, Chihuahua, México';
+---
+<Base
+  title="Aviso de privacidad | PragmaDev"
+  description="Cómo trata PragmaDev los datos personales que nos compartes en el formulario de contacto, WhatsApp o correo, y cómo ejercer tus derechos ARCO."
+>
+  <Header />
+  <main id="contenido" class="legal">
+    <div class="wrap doc">
+      <h1 class="display">Aviso de privacidad</h1>
+      <p class="meta">Última actualización: {updated}</p>
+
+      <h2>1. Quién es responsable de tus datos</h2>
+      <p>{responsable}, que opera bajo el nombre comercial <strong>PragmaDev</strong>, con domicilio en {domicilio}, es responsable del tratamiento de los datos personales que nos proporcionas, en términos de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+      <p>Contacto para temas de privacidad: <a href={`mailto:${site.email}`}>{site.email}</a> · {site.phone}.</p>
+
+      <h2>2. Qué datos recabamos</h2>
+      <p>Cuando nos escribes por el formulario de esta página, por WhatsApp o por correo, recabamos únicamente:</p>
+      <ul>
+        <li>Nombre.</li>
+        <li>Teléfono y/o correo electrónico.</li>
+        <li>Nombre de tu empresa o negocio (opcional).</li>
+        <li>El servicio que te interesa y el mensaje que nos escribas.</li>
+      </ul>
+      <p><strong>No recabamos datos personales sensibles</strong> ni datos financieros o patrimoniales por este medio. Te pedimos no incluirlos en tu mensaje.</p>
+
+      <h2>3. Para qué usamos tus datos</h2>
+      <p><strong>Finalidades necesarias</strong> para atender tu solicitud:</p>
+      <ul>
+        <li>Responder tu mensaje y darte la información que pediste.</li>
+        <li>Agendar el diagnóstico, preparar y darte seguimiento a la cotización o propuesta.</li>
+        <li>En caso de contratarnos, prestarte el servicio, facturar y darte soporte.</li>
+      </ul>
+      <p><strong>Finalidad adicional</strong>, que requiere tu consentimiento y no es necesaria para atenderte:</p>
+      <ul>
+        <li>Enviarte de vez en cuando información sobre nuevos servicios o promociones.</li>
+      </ul>
+      <p>Si no quieres que usemos tus datos para esta finalidad adicional, escríbenos a <a href={`mailto:${site.email}`}>{site.email}</a> con el asunto “No enviar promociones”. Negarte no afecta la atención que te damos.</p>
+
+      <h2>4. Con quién compartimos tus datos</h2>
+      <p>No vendemos ni rentamos tus datos. Solo los compartimos con proveedores que nos ayudan a operar (por ejemplo, el servicio de correo electrónico, WhatsApp y el hospedaje de esta página), que los tratan por cuenta nuestra y únicamente para las finalidades de este aviso, o cuando una autoridad competente lo requiera conforme a la ley.</p>
+
+      <h2>5. Cómo limitar el uso de tus datos o revocar tu consentimiento</h2>
+      <p>Puedes pedirnos en cualquier momento que limitemos el uso o la divulgación de tus datos, o revocar tu consentimiento, escribiendo a <a href={`mailto:${site.email}`}>{site.email}</a>. La revocación no tiene efectos hacia atrás y, si el dato es necesario para un servicio en curso, te explicaremos cómo te afecta.</p>
+
+      <h2>6. Tus derechos ARCO</h2>
+      <p>Tienes derecho a <strong>Acceder</strong> a tus datos, <strong>Rectificarlos</strong> si son incorrectos, <strong>Cancelarlos</strong> cuando ya no sean necesarios y <strong>Oponerte</strong> a su uso para fines específicos. Para ejercerlos, envía un correo a <a href={`mailto:${site.email}`}>{site.email}</a> con:</p>
+      <ul>
+        <li>Tu nombre y un correo o domicilio para responderte.</li>
+        <li>Una identificación oficial (o, si actúa alguien por ti, la de esa persona y el documento que la acredite).</li>
+        <li>Qué derecho quieres ejercer y sobre qué datos; si es rectificación, qué debe cambiar.</li>
+      </ul>
+      <p>Te responderemos en un máximo de <strong>20 días hábiles</strong> y, si procede, lo haremos efectivo dentro de los <strong>15 días hábiles</strong> siguientes. Estos plazos pueden ampliarse una sola vez por un periodo igual cuando el caso lo justifique. Ejercer tus derechos es gratuito; solo podrían cobrarse gastos de envío o reproducción, si los hubiera.</p>
+
+      <h2>7. Cookies y datos de navegación</h2>
+      <p>Esta página no usa cookies de publicidad ni de seguimiento. El proveedor de hospedaje puede registrar datos técnicos básicos (como la dirección IP y el navegador) para seguridad y funcionamiento del sitio.</p>
+
+      <h2>8. Cambios a este aviso</h2>
+      <p>Cualquier cambio a este aviso se publicará en esta misma página, indicando la fecha de la última actualización.</p>
+
+      <h2>9. Autoridad</h2>
+      <p>Si consideras que tu derecho a la protección de datos fue vulnerado, puedes acudir a la Secretaría Anticorrupción y Buen Gobierno, autoridad en la materia.</p>
+
+      <p class="back"><a href="/">Volver a la página principal</a></p>
+    </div>
+  </main>
+  <WhatsAppFab />
+</Base>
+
+<style>
+  .legal { padding: clamp(40px, 6vw, 80px) 0 120px; }
+  .doc { max-width: 760px; }
+  h1 { font-size: clamp(26px, 3vw, 38px); margin-bottom: 8px; }
+  .meta { color: var(--text-3); font-size: 15px; margin-bottom: 40px; }
+  h2 { font-size: 21px; margin: 36px 0 12px; }
+  p, li { color: var(--text-2); font-size: 17px; }
+  p + p { margin-top: 12px; }
+  ul { margin: 10px 0 12px; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+  strong { color: #fff; }
+  a { color: var(--green); }
+  .back { margin-top: 48px; }
+</style>

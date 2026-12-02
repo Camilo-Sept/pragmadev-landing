@@ -18,7 +18,7 @@ import { site, services, serviceIcons } from '../data/site';
         <div class="panel" id="submenu-servicios">
           <div class="wrap panel-grid">
             {services.map((s) => (
-              <a class="item" href={`#${s.id}`}>
+              <a class="item" href={`/#${s.id}`}>
                 <span class="ico" style={`background:${s.color}`}>
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={s.ink} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={serviceIcons[s.id]} />
                 </span>
@@ -29,15 +29,15 @@ import { site, services, serviceIcons } from '../data/site';
             <div class="diag">
               <strong>¿No sabes qué necesitas?</strong>
               <span>Cuéntanos el problema y te decimos cómo resolverlo, sin costo.</span>
-              <a href="#cotizar" class="diag-btn">Pedir diagnóstico</a>
+              <a href="/#cotizar" class="diag-btn">Pedir diagnóstico</a>
             </div>
           </div>
         </div>
       </div>
-      <a href="#experiencia" class="link">Experiencia</a>
-      <a href="#como-trabajamos" class="link">Cómo trabajamos</a>
-      <a href="#nosotros" class="link">Nosotros</a>
-      <a href="#preguntas" class="link">Preguntas</a>
+      <a href="/#experiencia" class="link">Experiencia</a>
+      <a href="/#como-trabajamos" class="link">Cómo trabajamos</a>
+      <a href="/#nosotros" class="link">Nosotros</a>
+      <a href="/#preguntas" class="link">Preguntas</a>
       <a href={site.cotizadorUrl} class="link team">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
         Acceso equipo
@@ -45,7 +45,7 @@ import { site, services, serviceIcons } from '../data/site';
     </nav>
 
     <div class="right">
-      <a href="#cotizar" class="cta">Cotizar</a>
+      <a href="/#cotizar" class="cta">Cotizar</a>
       <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-burger>
         <svg class="i-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
@@ -75,7 +75,7 @@ import { site, services, serviceIcons } from '../data/site';
   burger?.addEventListener('click', () => setMenu(!menu?.classList.contains('open')));
 
   // Cerrar al elegir una opción, al dar clic fuera o con Escape
-  header?.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', () => { setDd(false); setMenu(false); }));
+  header?.querySelectorAll('a[href^="/#"]').forEach((a) => a.addEventListener('click', () => { setDd(false); setMenu(false); }));
   document.addEventListener('click', (e) => {
     if (header && !header.contains(e.target as Node)) { setDd(false); setMenu(false); }
   });
