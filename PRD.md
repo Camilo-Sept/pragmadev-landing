@@ -31,8 +31,8 @@ cotizador es una aplicación aparte para el equipo.
 - Leer el aviso de privacidad.
 
 **Equipo PragmaDev**
-- Recibir cada formulario por correo (contacto@pragmadev.com, por confirmar).
-- Entrar al cotizador desde un enlace discreto "Acceso equipo" que lleva a `app.pragmadev.com` (u otro subdominio).
+- Recibir cada formulario por correo (ventas@pragmadev.com.mx).
+- Entrar al cotizador desde un enlace discreto "Acceso equipo" que lleva a `app.pragmadev.com.mx` (u otro subdominio).
 
 ## Casos incómodos y sus reglas
 
@@ -80,7 +80,7 @@ cotizador es una aplicación aparte para el equipo.
 
 ## Pendientes de confirmar
 
-- Correo exacto de contacto y acceso al dominio pragmadev.com (Ernesto).
+- ~~Correo y dominio~~: confirmados el 1 dic 2026 (ventas@pragmadev.com.mx, pragmadev.com.mx). Falta acceso al DNS del dominio.
 - Número de WhatsApp Business (cuando exista).
 - Subdominio del cotizador.
 - Logo en vector o PNG transparente (si no hay, se limpian los JPG actuales).

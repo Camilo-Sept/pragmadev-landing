@@ -6,8 +6,8 @@ export const site = {
   name: 'PragmaDev',
   tagline: 'Desarrollo, soporte y automatización',
   city: 'Ciudad Juárez, Chihuahua',
-  email: 'contacto@pragmadev.com', // pendiente de confirmar
-  cotizadorUrl: import.meta.env.PUBLIC_COTIZADOR_URL || 'https://app.pragmadev.com', // pendiente
+  email: 'ventas@pragmadev.com.mx',
+  cotizadorUrl: import.meta.env.PUBLIC_COTIZADOR_URL || 'https://app.pragmadev.com.mx', // subdominio del cotizador: pendiente
   hasWhatsapp: whatsappNumber.length > 0,
 };
 

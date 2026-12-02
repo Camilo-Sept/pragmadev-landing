@@ -14,7 +14,7 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 ### Contacto (lo que trae clientes)
 9. **Formulario**: 3 campos, validación (correo **o** teléfono), sin doble envío, no pierde lo escrito si falla.
 10. **Envío por correo**: función serverless + servicio de correo + protección anti-spam; llega a
-    contacto@pragmadev.com (o el correo de prueba mientras Ernesto lo confirma).
+    ventas@pragmadev.com.mx.
 11. **Botones de WhatsApp** con mensaje prellenado ("Quiero una cita" / "Quiero cotizar"), botón verde en el menú y botón flotante; número configurable.
 12. **Aviso de privacidad**: borrador para que lo revisen, publicado y enlazado desde el formulario.
 
@@ -28,7 +28,7 @@ Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no
 ### Cierre
 18. **Pie de página + SEO básico**: título, descripción, imagen para compartir en WhatsApp/Facebook, favicon.
 19. **Revisión final en celular y velocidad** (menos de 3 s con datos móviles) y las 9 pruebas del PRD.
-20. **Conectar el dominio pragmadev.com** (con Ernesto) y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
+20. **Conectar el dominio pragmadev.com.mx** (con Ernesto) y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._

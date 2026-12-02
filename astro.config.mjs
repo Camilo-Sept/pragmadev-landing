@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
-// URL final pendiente de confirmar (dominio pragmadev.com).
+// Dominio oficial.
 export default defineConfig({
-  site: 'https://pragmadev.com',
+  site: 'https://pragmadev.com.mx',
 });
