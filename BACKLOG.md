@@ -5,13 +5,11 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-- Sprint 4: diseño del rediseño en el canvas (26) con textos nuevos (27) y sección de experiencia (35).
+_(nada: Sprint 5 por aprobar)_
 
 ## Por hacer
 
 ### Rediseño (PRD v2)
-26. **Diseño en canvas del rediseño**: portada con formulario a la derecha, menú con submenú y "Cotizar", tarjetas de servicios con ilustración de pantalla, dos botones flotantes. Se aprueba antes de construir.
-27. **Textos nuevos**: frase de portada sobria, servicios con el detalle real (Soporte y Redes reescritos, incluyendo venta de equipo), "Por qué nosotros", Quiénes somos más profesional.
 28. **Portada con formulario** (construir lo aprobado): enviar por WhatsApp (sin servidor) o por correo.
 29. **Menú con submenú de servicios + botón Cotizar**, también en celular.
 30. **Dos botones flotantes** (WhatsApp y correo) y quitar los demás botones de WhatsApp de la página.
@@ -52,6 +50,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 ## Terminado
 
 - PRD v2 y backlog del rediseño aprobados (1 dic 2026).
+- Sprint 4: diseño del rediseño aprobado en el canvas (página "Rediseño (dic 2026)"): portada "El departamento de TI de tu negocio" con formulario, menú con submenú, servicios con pantallas animadas, experiencia, cómo trabajamos y por qué nosotros con íconos, preguntas frecuentes, dos botones flotantes con texto (26 y 27). Las respuestas de las preguntas frecuentes se redactan al construir la tarea 33.
 - PRD v1 aprobado (29 nov 2026). Backlog aprobado (29 nov 2026).
 - Sprint 1: skills de diseño (frontend-design + taste-skill), logo para web en `brand/`, tres propuestas de hero y dirección "D · La mezcla". Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X
 - Sprint 2: proyecto Astro, portada + menú + botón flotante, sección de servicios. https://pragmadev-landing.vercel.app
