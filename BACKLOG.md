@@ -1,51 +1,59 @@
 # BACKLOG — Landing de PragmaDev
 
 Ordenado por importancia: lo de arriba va primero. Cada tarea se termina y se prueba por separado.
-Fuente de verdad: PRD.md. Si algo nuevo aparece, se anota aquí en su lugar y no se construye fuera de sprint.
+Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí en su lugar y no se construye fuera de sprint.
 
 ## En curso
 
-- Sprint 3: secciones ¿Te suena?, Cómo trabajamos y Quiénes somos publicadas; esperando tu prueba.
+_(nada: PRD v2 y este backlog por aprobar)_
 
 ## Por hacer
 
-### Base y dirección visual
+### Rediseño (PRD v2)
+26. **Diseño en canvas del rediseño**: portada con formulario a la derecha, menú con submenú y "Cotizar", tarjetas de servicios con ilustración de pantalla, dos botones flotantes. Se aprueba antes de construir.
+27. **Textos nuevos**: frase de portada sobria, servicios con el detalle real (Soporte y Redes reescritos), "Por qué nosotros", Quiénes somos más profesional.
+28. **Portada con formulario** (construir lo aprobado): enviar por WhatsApp (sin servidor) o por correo.
+29. **Menú con submenú de servicios + botón Cotizar**, también en celular.
+30. **Dos botones flotantes** (WhatsApp y correo) y quitar los demás botones de WhatsApp de la página.
+31. **Servicios en tarjetas con ilustración** de pantalla (laptop/celular) en nuestros colores; 4 servicios del PRD v2.
+32. **Problemas comunes sin animación de tachado**, legibles en celular y escritorio.
+33. **Preguntas frecuentes + horario** (tiempos, pagos, factura, soporte, visitas, lunes a sábado 8–18).
 
-### Contacto (lo que trae clientes)
-9. **Formulario**: 3 campos, validación (correo **o** teléfono), sin doble envío, no pierde lo escrito si falla.
-10. **Envío por correo**: función serverless + servicio de correo + protección anti-spam; llega a
-    ventas@pragmadev.com.mx.
+### Contacto
+10. **Envío por correo**: función serverless + Resend + anti-spam; llega a ventas@pragmadev.com.mx. Necesita cuenta de Resend y acceso al DNS.
 12. **Aviso de privacidad**: borrador para que lo revisen, publicado y enlazado desde el formulario.
 
-### Demos (todas con etiqueta "Demo · datos de ejemplo")
-13. **Demo n8n: facturas que se capturan solas** (correo → IA lee RFC/monto/fecha → Excel → resumen semanal), flujo animado.
-14. **Demo inventario.**
-15. **Demo punto de venta.**
-16. **Demo control de visitas a planta.**
-17. **Demo dashboard de restaurante.**
+### Ilustraciones de pantallas (antes "demos"; marcadas "Ejemplo", datos ficticios)
+13. **Flujo n8n de facturas** (para Automatización).
+14. **Inventario.**
+15. **Punto de venta** (para Desarrollo).
+16. **Control de visitas** con QR y foto.
+17. **Dashboard de ventas de restaurante.**
 
 ### Cierre
-18. **Pie de página + SEO básico**: título, descripción, imagen para compartir en WhatsApp/Facebook, favicon.
-19. **Revisión final en celular y velocidad** (menos de 3 s con datos móviles) y las 9 pruebas del PRD.
-20. **Conectar el dominio pragmadev.com.mx** (con Ernesto) y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
+18. **SEO básico**: título, descripción, imagen para compartir en WhatsApp/Facebook.
+19. **Revisión final** en celular y velocidad (menos de 3 s) y las 10 pruebas del PRD.
+20. **Conectar el dominio pragmadev.com.mx** y publicar. Antes: pasar Vercel de Hobby (no comercial) a Pro, o mover a un hosting con uso comercial gratis.
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
 
 ### Después del MVP
+34. **Agendar citas en línea** (citas de Google Calendar u otra opción gratuita) enlazado desde el formulario.
+35. **Sección de experiencia** con proyectos reales de PragmaDev (seminario, puntos de venta) con permiso.
 21. Medir visitas y clics a WhatsApp/formulario (analítica respetuosa de la privacidad).
 22. Pasar el formulario a **n8n** (correo + WhatsApp + registro en hoja). Primer proyecto de aprendizaje de n8n.
 23. Agente de IA en WhatsApp para preguntas frecuentes y agendar la llamada de diagnóstico.
-24. Casos de clientes reales (con permiso) conforme existan.
 25. Versión en inglés y oferta para Estados Unidos.
+
+### Reemplazadas por el PRD v2
+- 9. Formulario de 3 campos → pasa a la tarea 28 (portada con formulario).
 
 ## Terminado
 
-- PRD aprobado (29 nov 2026).
-- Backlog aprobado (29 nov 2026).
-- Sprint 1, tarea 1: skills de diseño buscadas con find-skills. Se usan frontend-design + taste-skill (adaptada); Impeccable descartada porque descarga un binario.
-- Sprint 1, tarea 2: logo para web en `brand/` (isotipo transparente, logo horizontal reconstruido con Syncopate Bold, favicons). Pendiente: original en vector.
-- Tarea 11: botones de WhatsApp conectados al 656 826 2112 con mensaje prellenado por botón (menú, portada, flotante, cada servicio); teléfono y correo en el pie (1 dic 2026).
-- Sprint 3: sección ¿Te suena? (6b), Cómo trabajamos (7) y Quiénes somos (8).
-- Sprint 2: proyecto Astro (tarea 4), portada + menú + botón flotante de WhatsApp (tarea 5) y sección de servicios (tarea 6). URL de prueba: https://pragmadev-landing.vercel.app
-- Sprint 1, tarea 3: tres propuestas de hero y **dirección aprobada: "D · La mezcla"** (portada con mosaico de servicios, sección ¿Te suena? con 6 problemas, demo n8n de facturas, WhatsApp muy visible con botón flotante). Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X
+- PRD v1 aprobado (29 nov 2026). Backlog aprobado (29 nov 2026).
+- Sprint 1: skills de diseño (frontend-design + taste-skill), logo para web en `brand/`, tres propuestas de hero y dirección "D · La mezcla". Canvas: https://claude.ai/artifact/Svp6ZAcW7YeG8qwH1i7v3X
+- Sprint 2: proyecto Astro, portada + menú + botón flotante, sección de servicios. https://pragmadev-landing.vercel.app
+- Sprint 3: ¿Te suena?, Cómo trabajamos, Quiénes somos.
+- Tarea 11: botones de WhatsApp al 656 826 2112; teléfono y correo en el pie (1 dic 2026).
+- Dominio pragmadev.com.mx y correo ventas@pragmadev.com.mx confirmados (1 dic 2026).

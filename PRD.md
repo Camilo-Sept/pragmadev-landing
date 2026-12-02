@@ -1,38 +1,66 @@
 # PRD — Landing de PragmaDev
 
-**Versión:** 1 (borrador para aprobación) · **Fecha:** 29 nov 2026 · **Dueños:** Camilo y Ernesto
+**Versión:** 2 (borrador para aprobación) · **Fecha:** 1 dic 2026 · **Dueños:** Camilo y Ernesto
+**Cambios de la v2:** nuevo enfoque "tu departamento de TI", portada con formulario, solo dos botones flotantes
+(WhatsApp y correo), servicios presentados con ilustraciones de pantallas, preguntas frecuentes, horario, sin
+animación de tachado. Referencias: SmartSites, Integrass, CUU Apps, Netguru, Capital Numbers, Newemage.
 
 ## Para qué existe
 
-Que un dueño o encargado de un negocio llegue a la página, entienda en segundos que **PragmaDev resuelve la
-tecnología de su negocio** y nos deje sus datos o nos escriba por WhatsApp. Es la puerta de entrada pública; el
-cotizador es una aplicación aparte para el equipo.
+Que un dueño o encargado de un negocio llegue a la página, entienda en segundos que **PragmaDev es el
+departamento de TI de su negocio** (aplicaciones, automatización, soporte y redes) y nos deje sus datos o nos
+escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una aplicación aparte para el equipo.
 
 ## Para quién
 
-- **Cliente principal:** negocios chicos y medianos (restaurantes, tiendas, consultorios, distribuidoras).
+- **Cliente principal:** negocios chicos y medianos (restaurantes, tiendas, consultorios, distribuidoras,
+  organizaciones) que no tienen área de sistemas.
 - **Cliente secundario:** empresas medianas e industriales (maquiladoras, logística).
-- **Zona:** base en Ciudad Juárez, Chih.; atendemos todo México a distancia.
+- **Zona:** Ciudad Juárez, Chih., en sitio; resto de México a distancia.
+
+## Qué hacemos (los 4 servicios)
+
+1. **Desarrollo de aplicaciones.** Web como opción principal; de escritorio y móviles (Android) cuando el caso lo
+   pide. Puntos de venta, inventarios, control de visitas y accesos, dashboards y reportes, bases de datos locales
+   con respaldo en la nube.
+2. **Automatización.** Flujos con n8n, scripts y programas que corren procesos a ciertas horas, extracción de datos
+   de PDF y documentos, integraciones entre sistemas.
+3. **Soporte técnico.** Todo lo que falla en una computadora: reparación, mantenimiento, impresoras, usuarios,
+   respaldos. En sitio en Juárez y remoto. Soporte después de la entrega por contrato.
+4. **Redes e infraestructura.** Cableado estructurado, cámaras CCTV, switches, routers, access points, control de
+   acceso. Venta e instalación, o revisión y configuración de lo que el cliente ya tiene.
+
+## Por qué nosotros (solo cosas ciertas)
+
+- Trato personalizado: hablas directo con los ingenieros que hacen el trabajo.
+- Respondemos el mismo día en horario de atención.
+- Vamos a tu negocio cuando hace falta.
+- Facturamos.
+- Soporte después de la entrega, incluido en el contrato según lo que necesites.
+- Más de 20 años de experiencia en TI.
 
 ## Qué puede hacer cada usuario
 
-**Visitante (público general)**
-- Entender qué hacemos: Desarrollo a la medida · Automatización e IA · Soporte técnico · Equipo e infraestructura
-  (laptops, desktops, redes, CCTV).
-- Ver 5 demos visuales, marcadas como **"Demo"**: automatización n8n de facturas que se capturan solas (flujo animado; cambió el 29 nov, antes era prospectos por WhatsApp),
-  inventario, control de visitas a planta, dashboard de restaurante y punto de venta.
-- Leer quiénes somos (sin fotos ni nombres): "un equipo de ingenieros con más de 20 años resolviendo tecnología
-  para empresas", experiencia en sectores como logística e industria, y cómo trabajamos:
-  cuéntanos tu problema → diagnóstico sin costo → propuesta clara → entregas por etapas.
-- Dejar sus datos en un formulario de 3 campos: nombre, correo **o** teléfono, qué necesita (opciones + texto
-  opcional).
-- Escribirnos directo por WhatsApp con mensaje prellenado ("Quiero una cita" / "Quiero cotizar"). El botón de WhatsApp es el elemento más visible de la página: botón principal en la portada, botón en el menú y botón flotante.
-- Ver una sección "¿Te suena?" con problemas comunes de negocio y su solución.
+**Visitante**
+- Ver en la portada qué hacemos, en una frase sobria, y un **formulario corto a la derecha**: nombre, empresa
+  (opcional), correo **o** teléfono, qué necesita (opciones) y mensaje (opcional). Lo puede enviar **por WhatsApp**
+  (abre el chat con el mensaje ya armado) **o por correo**.
+- Usar el **menú con submenú de servicios** y un botón **"Cotizar"** que lleva al formulario.
+- Ver los 4 servicios en tarjetas con **ilustración de una pantalla real** (laptop o celular), una línea de qué
+  hace, ejemplos y "Ver más".
+- Ver problemas comunes de negocio y su solución, **sin animación de tachado**, legibles en celular y escritorio.
+- Ver cómo trabajamos: problema → diagnóstico sin costo → propuesta → entregas por etapas.
+- Leer quiénes somos y por qué elegirnos.
+- Leer **preguntas frecuentes**: tiempos, forma de pago (anticipo y pagos por etapas; licencias), facturación,
+  soporte después de entregar, visitas en sitio, horario.
+- Escribirnos con **dos botones flotantes**: WhatsApp y correo. Son los únicos botones de contacto fijos; no hay
+  más botones de WhatsApp regados por la página.
+- Ver el horario: **lunes a sábado de 8:00 a 18:00**. Domingo: respondemos el lunes, salvo emergencias de clientes.
 - Leer el aviso de privacidad.
 
 **Equipo PragmaDev**
-- Recibir cada formulario por correo (ventas@pragmadev.com.mx).
-- Entrar al cotizador desde un enlace discreto "Acceso equipo" que lleva a `app.pragmadev.com.mx` (u otro subdominio).
+- Recibir cada formulario enviado por correo en ventas@pragmadev.com.mx; los de WhatsApp llegan al 656 826 2112.
+- Entrar al cotizador desde un enlace discreto "Acceso equipo" (`app.pragmadev.com.mx`, por confirmar).
 
 ## Casos incómodos y sus reglas
 
@@ -40,63 +68,65 @@ cotizador es una aplicación aparte para el equipo.
 |---|---|
 | Formulario sin correo ni teléfono | No se envía; se pide al menos uno, con mensaje claro |
 | Correo o teléfono con formato inválido | Se marca el campo y se explica qué falta |
-| Falla el envío del correo | El visitante ve un error amable y el botón de WhatsApp como alternativa; no se pierde lo que escribió |
-| Bots o spam | Protección invisible (campo trampa / límite por IP); sin captchas molestos |
-| Alguien da doble clic en Enviar | Se envía una sola vez |
-| Aún no existe el número de WhatsApp Business | El botón usa un número configurable; hasta tenerlo, se oculta o usa un número temporal que ustedes decidan |
-| Visitante en celular | Todo funciona y se ve bien en móvil (la mayoría llegará así) |
-| Alguien cree que una demo es un cliente real | Cada demo dice "Demo" y "con datos de ejemplo" a la vista |
-| El cotizador está caído | No afecta a la landing; el enlace simplemente abre el cotizador |
+| Falla el envío por correo | Error amable y opción de mandarlo por WhatsApp; no se pierde lo escrito |
+| Bots o spam | Protección invisible (campo trampa / límite por IP); sin captchas |
+| Doble clic en Enviar | Se envía una sola vez |
+| Mensaje fuera de horario | Aviso: "Te respondemos el siguiente día hábil a partir de las 8:00" |
+| Visitante en celular | Todo funciona y se lee bien en móvil (la mayoría llegará así) |
+| Alguien cree que una ilustración es un cliente real | Las pantallas de ejemplo dicen "Ejemplo" y usan datos ficticios |
 
 ## Estilo
 
-- Habla de **tú**, cercano y claro, sin palabrería corporativa.
-- Fondo **azul noche** (`#03173A`) con acentos azul (`#0464E9`), cian y verde (`#10E36A`) del logo.
-- Nada genérico de IA: diseño con intención y creatividad, como de un estudio con criterio. Se harán 2–3
-  propuestas de la parte de arriba para elegir dirección antes de construir la página completa.
+- Habla de **tú**, claro y profesional; nada rimbombante ni frases de agencia.
+- Fondo **azul noche** (`#03173A`) con acentos azul (`#0464E9`), cian y verde (`#10E36A`) del logo; sobrio.
+- Íconos sencillos para cada servicio y ventaja.
+- Animación solo donde ayuda (portada y botones), nunca que impida leer.
+- El nuevo diseño se aprueba en el canvas antes de construirlo.
 
 ## Por ahora no
 
-- Versión en inglés y venta formal a clientes en Estados Unidos (requiere resolver facturación en USD, contratos y
-  temas fiscales).
-- Agente de IA en WhatsApp (fase 2: primero aprender qué preguntan los clientes reales).
-- Pasar el formulario a n8n (fase 2: primer proyecto de aprendizaje de n8n).
-- Casos de clientes reales (se agregan con permiso cuando existan).
-- Fotos o nombres del equipo.
+- Versión en inglés y venta formal a Estados Unidos.
+- Agente de IA en WhatsApp y formulario vía n8n (fase 2).
+- **Calendario para agendar citas** en línea (se agrega después del MVP; propuesta: citas de Google Calendar).
+- Casos de clientes con nombre (se agregan con permiso). Cifras inventadas: nunca.
+- Fotos o nombres del equipo; logos de clientes.
 - Blog, tienda en línea, precios publicados, chat en vivo.
 - Mostrar cualquier sistema, código o dato de empleadores actuales o anteriores.
 
 ## Cómo sé que está lista
 
-1. Abro la página en mi celular y en la computadora y se ve bien en ambos.
+1. Abro la página en celular y computadora y se ve bien en ambos.
 2. En menos de 10 segundos alguien que no nos conoce puede decir qué hace PragmaDev.
-3. Lleno el formulario con datos de prueba y me llega el correo con todo lo que escribí.
-4. Intento enviar el formulario sin correo ni teléfono y no me deja, con un mensaje claro.
-5. El botón de WhatsApp abre el chat con el mensaje ya escrito.
-6. Las 5 demos se ven, se entienden y dicen "Demo".
-7. "Acceso equipo" me lleva al login del cotizador.
-8. El aviso de privacidad está publicado y enlazado desde el formulario.
-9. La página carga rápido (menos de 3 s en celular con datos móviles).
+3. Lleno el formulario y lo envío por correo: me llega a ventas@ con todo lo que escribí.
+4. Lo envío por WhatsApp: se abre el chat al 656 826 2112 con el mensaje armado.
+5. Sin correo ni teléfono no me deja enviarlo, con un mensaje claro.
+6. Solo hay dos botones flotantes (WhatsApp y correo) y funcionan.
+7. El submenú de servicios y el botón "Cotizar" funcionan en celular y computadora.
+8. Las preguntas frecuentes responden tiempos, pagos, factura, soporte y horario.
+9. "Acceso equipo" lleva al cotizador; el aviso de privacidad está enlazado desde el formulario.
+10. Carga en menos de 3 s en celular con datos móviles.
 
 ## Pendientes de confirmar
 
-- ~~Correo y dominio~~: confirmados el 1 dic 2026 (ventas@pragmadev.com.mx, pragmadev.com.mx). Falta acceso al DNS del dominio.
-- ~~Número de WhatsApp~~: 656 826 2112 (1 dic 2026).
+- Qué proyectos se pueden mencionar como experiencia de PragmaDev (ver nota abajo).
 - Subdominio del cotizador.
-- Logo en vector o PNG transparente (si no hay, se limpian los JPG actuales).
+- Acceso al DNS de pragmadev.com.mx.
+- Logo en vector (se usa el reconstruido mientras tanto).
 
-## Notas técnicas (propuesta)
+**Nota de experiencia.** Proyectos que nos contaron: sistema de registro con base de datos local y respaldo en la
+nube para un seminario (1 semana), puntos de venta para restaurantes y tiendas (inventario, cortes, arqueos,
+dashboard de ventas), extracción de datos de PDF a TXT, control de accesos con app Android y fotos, registro de
+visitas con aviso por correo/WhatsApp y QR. Solo se mencionan los hechos como PragmaDev o con permiso del dueño;
+los hechos para el empleador no se mencionan.
 
-Sitio estático, rápido y barato de hospedar (Vercel, igual que el cotizador). El formulario usa una función
-serverless que manda el correo con un servicio de envío (p. ej. Resend). El cotizador sigue en su propio repo y
-despliegue.
+## Notas técnicas
 
-## Ideas para el cotizador (van a su propio backlog, no a este proyecto)
+Astro, sitio estático en Vercel. Envío por correo con una función serverless + Resend. Envío por WhatsApp sin
+servidor: el formulario arma el mensaje y abre `wa.me`.
 
-- Módulo de **clientes** con PDFs e historial de trabajos (mini CRM).
-- Módulo de **proveedores** con PDFs e historial.
-- **Catálogo de productos con fotos** (laptops, desktops, redes, CCTV) con costo de proveedor + margen, para
-  agregarlos a cotizaciones.
-- Cotizar en **3 clicks** por paquetes; reglas comerciales en "Ajustes avanzados".
-- Límite de intentos de login, `noindex` y recuperación de contraseña.
-- Revisar que las horas técnicas no reciban riesgo/comisión/descuento IA por estar en el subtotal único.
+## Ideas para el cotizador (van a su propio backlog)
+
+- Clientes y proveedores con PDFs e historial; catálogo de productos con fotos y margen.
+- Cotizar en 3 clicks por paquetes; definir precios (Camilo y Ernesto piden ayuda para saber cuánto cobrar).
+- Licencias de 3, 6 y 12 meses como modalidad de cobro.
+- Límite de intentos de login, `noindex`, recuperación de contraseña; revisar horas técnicas en el subtotal.
