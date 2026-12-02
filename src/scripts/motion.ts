@@ -23,6 +23,8 @@ mm.add(
     }
 
     // 1) Portada: los cuadritos del logo llegan volando y se acomodan; el título manda, lo demás lo sigue.
+    //    El párrafo que explica qué hacemos se pinta de inmediato (es lo más grande de la portada en celular
+    //    y Google mide cuándo aparece: LCP).
     const px = $('[data-hero="px"]');
     const hero = gsap.timeline({ defaults: { duration: 1.2 } });
     hero
@@ -31,7 +33,6 @@ mm.add(
         onComplete: () => px.forEach((el) => { gsap.set(el, { clearProps: 'transform' }); el.classList.add('floating'); }),
       }, 0)
       .fromTo('[data-hero="title"]', { y: 28, autoAlpha: 0 }, { y: 0, autoAlpha: 1, ease: 'power4.out' }, 0.1)
-      .fromTo('[data-hero="lead"]', { y: 16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 1.1 }, 0.35)
       .fromTo('[data-hero="form"]', { y: 24, scale: 0.98, autoAlpha: 0 }, { y: 0, scale: 1, autoAlpha: 1, duration: 1.3 }, 0.45)
       .fromTo('[data-hero="fact"]', { y: 10, autoAlpha: 0 }, {
         y: 0, autoAlpha: 1, duration: 0.9, stagger: { amount: 0.45, ease: 'sine.out' },
