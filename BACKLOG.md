@@ -5,7 +5,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 
 ## En curso
 
-- Sprint 8: aviso de privacidad (12), SEO e imagen para compartir (18) publicados; falta decidir los datos del responsable para el aviso.
+- Sprint 8: aviso de privacidad (12), SEO e imagen para compartir (18) publicados. Responsable: Ernesto Hernández Vázquez, Ciudad Juárez (2 dic 2026).
 - Sprint 9: revisión final (19). Velocidad en celular: 99–100 en Lighthouse, la parte más grande aparece en 1.4 s (antes 3.1 s; el párrafo de la portada ya no espera la animación). Pruebas 1, 2, 4–10 del PRD pasan en automático; la 3 (correo directo a ventas@) depende de la tarea 10. Esperando tu prueba en celular.
 
 ## Por hacer
