@@ -27,13 +27,16 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
     - ✅ Zona pragmadev.com.mx agregada (plan Free). Registros del correo de GoDaddy importados y en "DNS only": MX → mail (107.180.112.172), SPF, DMARC, autodiscover, cpanel/webdisk/whm.
     - ✅ Nameservers cambiados en GoDaddy (2 dic 2026).
     - ✅ pragmadev.com.mx conectado a Pages; www redirige con una regla de Cloudflare.
-    - ⏳ Desconectar/borrar el proyecto viejo de Vercel (pedir permiso).
+    - ✅ Proyecto viejo de Vercel borrado (3 dic 2026).
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
 
 ### Después del MVP
 37. **Perfil de Empresa en Google** y **Search Console** (ver docs/SEO.md). Lo hacen Camilo y Ernesto; Claude guía.
+    - ✅ Search Console: propiedad de dominio pragmadev.com.mx verificada por DNS (TXT en Cloudflare, no borrarlo), cuenta ivan.orpineda.dev@gmail.com. Sitemap enviado y portada en cola de indexación (3 dic 2026).
+    - ⏳ Agregar a Ernesto como propietario en Search Console (Ajustes → Usuarios y permisos).
+    - ⏳ Perfil de Empresa en Google (Maps).
 34. **Agendar citas en línea** (citas de Google Calendar u otra opción gratuita) enlazado desde el formulario.
 21. Medir visitas y clics a WhatsApp/formulario (analítica respetuosa de la privacidad).
 22. Pasar el formulario a **n8n** (correo + WhatsApp + registro en hoja). Primer proyecto de aprendizaje de n8n.
