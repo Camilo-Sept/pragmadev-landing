@@ -13,7 +13,10 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 ### Rediseño (PRD v2)
 
 ### Contacto
-10. **Envío por correo**: función serverless + Resend + anti-spam; llega a ventas@pragmadev.com.mx. Necesita cuenta de Resend y acceso al DNS.
+10. **Envío por correo**: función serverless + Resend + anti-spam; llega a ventas@pragmadev.com.mx.
+    - ✅ Dominio en Resend con registros en Cloudflare (DKIM `resend._domainkey`, CNAME `send` y `rsend`, todo DNS only; recepción apagada para no tocar el correo de GoDaddy).
+    - ✅ Función `functions/api/contacto.ts`: valida, trampa para bots, tiempo mínimo, solo acepta envíos de nuestra página; "Responder" contesta al cliente si dejó correo. Si falla, abre el correo de la persona (plan B).
+    - ⏳ Crear la llave de Resend (solo envío, dominio pragmadev.com.mx) y pegarla en Cloudflare Pages como secreto `RESEND_API_KEY`. Luego prueba real.
 
 ### Ilustraciones de pantallas (antes "demos"; marcadas "Ejemplo", datos ficticios)
 

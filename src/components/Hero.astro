@@ -87,8 +87,9 @@ const facts = [
   const isEmail = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
   const isPhone = (v: string) => v.replace(/\D/g, '').length >= 10;
 
+  const loadedAt = Date.now();
   let busy = false;
-  form?.addEventListener('submit', (e) => {
+  form?.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (busy || !form) return;
     const sub = (e as SubmitEvent).submitter as HTMLButtonElement | null;
@@ -132,9 +133,30 @@ const facts = [
       window.open(`https://wa.me/${form.dataset.wa}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
       if (ok) { ok.textContent = 'Abrimos WhatsApp con tu mensaje listo. Solo dale enviar.'; ok.hidden = false; }
     } else {
-      const subject = `Solicitud desde la página: ${servicio}`;
-      window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
-      if (ok) { ok.textContent = `Abrimos tu correo con el mensaje listo para ${form.dataset.email}. Solo dale enviar.`; ok.hidden = false; }
+      // 1) Intentamos mandarlo directo a ventas@ (función /api/contacto con Resend).
+      const btn = sub;
+      const label = btn?.innerHTML;
+      if (btn) { btn.disabled = true; btn.textContent = 'Enviando…'; }
+      let sent = false;
+      try {
+        const r = await fetch('/api/contacto', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ nombre, contacto, empresa, servicio, mensaje, sitio_web: data.get('sitio_web') || '', ms: Date.now() - loadedAt }),
+        });
+        sent = r.ok && (await r.json()).ok === true;
+      } catch { /* sin red o función caída: usamos el plan B */ }
+      if (btn) { btn.disabled = false; if (label) btn.innerHTML = label; }
+
+      if (sent) {
+        form.reset();
+        if (ok) { ok.textContent = `¡Listo, ${nombre.split(' ')[0]}! Recibimos tu mensaje y te contactamos pronto.`; ok.hidden = false; }
+      } else {
+        // 2) Plan B: abrimos el correo de la persona con el mensaje ya escrito.
+        const subject = `Solicitud desde la página: ${servicio}`;
+        window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+        if (ok) { ok.textContent = `No pudimos enviarlo desde aquí, así que abrimos tu correo con el mensaje listo para ${form.dataset.email}. Solo dale enviar.`; ok.hidden = false; }
+      }
     }
   });
 
