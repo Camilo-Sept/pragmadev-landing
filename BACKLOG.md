@@ -33,7 +33,7 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
 
 ### Después del MVP
-37. **Perfil de Empresa en Google** y **Search Console** (ver docs/SEO.md). Lo hacen Camilo y Ernesto; Claude guía.
+37. **Perfil de Empresa en Google** y **Search Console** (ver docs/SEO.md). Lo hacen Iván y Ernesto; Claude guía.
     - ✅ Search Console: propiedad de dominio pragmadev.com.mx verificada por DNS (TXT en Cloudflare, no borrarlo), cuenta ivan.orpineda.dev@gmail.com. Sitemap enviado y portada en cola de indexación (3 dic 2026).
     - ⏳ Agregar a Ernesto como propietario en Search Console (Ajustes → Usuarios y permisos).
     - ⏳ Perfil de Empresa en Google (Maps).

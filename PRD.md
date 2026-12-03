@@ -1,6 +1,6 @@
 # PRD — Landing de PragmaDev
 
-**Versión:** 2 (aprobada el 1 dic 2026) · **Fecha:** 1 dic 2026 · **Dueños:** Camilo y Ernesto
+**Versión:** 2 (aprobada el 1 dic 2026) · **Fecha:** 1 dic 2026 · **Dueños:** Iván y Ernesto
 **Cambios de la v2:** venta de equipo en todos los servicios de soporte y redes; nuevo enfoque "tu departamento de TI", portada con formulario, solo dos botones flotantes
 (WhatsApp y correo), servicios presentados con ilustraciones de pantallas, preguntas frecuentes, horario, sin
 animación de tachado. Referencias: SmartSites, Integrass, CUU Apps, Netguru, Capital Numbers, Newemage.
@@ -53,7 +53,7 @@ escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una apli
 - Ver problemas comunes de negocio y su solución, **sin animación de tachado**, legibles en celular y escritorio.
 - Ver cómo trabajamos: problema → diagnóstico sin costo → propuesta → entregas por etapas.
 - Leer quiénes somos y por qué elegirnos.
-- Ver **experiencia real**: proyectos hechos por Camilo y Ernesto, descritos sin nombre de empresa ni datos de clientes.
+- Ver **experiencia real**: proyectos hechos por Iván y Ernesto, descritos sin nombre de empresa ni datos de clientes.
 - Leer **preguntas frecuentes**: tiempos, forma de pago (anticipo y pagos por etapas; licencias), facturación,
   soporte después de entregar, visitas en sitio, horario.
 - Escribirnos con **dos botones flotantes**: WhatsApp y correo. Son los únicos botones de contacto fijos; no hay
@@ -115,7 +115,7 @@ escriba por WhatsApp. Es la puerta de entrada pública; el cotizador es una apli
 - Acceso al DNS de pragmadev.com.mx.
 - Logo en vector (se usa el reconstruido mientras tanto).
 
-**Experiencia (confirmada por Camilo el 1 dic 2026: todos son trabajo propio).** Sistema de registro con base de
+**Experiencia (confirmada por Iván el 1 dic 2026: todos son trabajo propio).** Sistema de registro con base de
 datos local y respaldo diario en la nube para una organización religiosa (1 semana); puntos de venta para
 restaurantes y tiendas (inventario, cortes, arqueos, reportes de ventas); control de accesos para caseta de
 logística (app Android sin internet, fotos con lectura automática de datos, panel web de administración); registro
@@ -131,6 +131,6 @@ servidor: el formulario arma el mensaje y abre `wa.me`.
 ## Ideas para el cotizador (van a su propio backlog)
 
 - Clientes y proveedores con PDFs e historial; catálogo de productos con fotos y margen.
-- Cotizar en 3 clicks por paquetes; definir precios (Camilo y Ernesto piden ayuda para saber cuánto cobrar).
+- Cotizar en 3 clicks por paquetes; definir precios (Iván y Ernesto piden ayuda para saber cuánto cobrar).
 - Licencias de 3, 6 y 12 meses como modalidad de cobro.
 - Límite de intentos de login, `noindex`, recuperación de contraseña; revisar horas técnicas en el subtotal.
