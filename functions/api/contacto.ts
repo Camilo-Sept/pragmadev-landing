@@ -10,7 +10,7 @@ interface Env {
 
 const TO = 'ventas@pragmadev.com.mx';
 const FROM = 'Página PragmaDev <web@pragmadev.com.mx>';
-const ALLOWED_HOSTS = /^(pragmadev\.com\.mx|www\.pragmadev\.com\.mx|[a-z0-9-]+\.pragmadev-landing\.pages\.dev|pragmadev-landing\.pages\.dev|localhost(:\d+)?)$/;
+const ALLOWED_HOSTS = /^(pragmadev\.com\.mx|www\.pragmadev\.com\.mx|(?:[a-z0-9-]+\.)?pragmadev-web\.pages\.dev|localhost(:\d+)?)$/;
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });

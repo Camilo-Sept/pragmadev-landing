@@ -1,6 +1,6 @@
 // Datos del sitio en un solo lugar. Lo marcado como "pendiente" se confirma con Ernesto.
 
-// 52 = México + los 10 dígitos. Se puede cambiar en Vercel con PUBLIC_WHATSAPP_NUMBER.
+// 52 = México + los 10 dígitos. Se puede cambiar en Cloudflare Pages con PUBLIC_WHATSAPP_NUMBER.
 const whatsappNumber = (import.meta.env.PUBLIC_WHATSAPP_NUMBER || '526568262112').trim();
 
 export const site = {

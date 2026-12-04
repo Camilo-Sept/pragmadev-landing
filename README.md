@@ -15,7 +15,7 @@ Variables (ver `.env.example`): `PUBLIC_WHATSAPP_NUMBER` y `PUBLIC_COTIZADOR_URL
 
 ## Hospedaje: Cloudflare Pages
 
-- Repo: github.com/PragmaDevMX/pragmadev-landing (organización de PragmaDev; Iván y Ernesto son dueños). Cada cambio en `main` se publica solo.
+- Repo: github.com/PragmaDevMX/pragmadev-landing (organización de PragmaDev; Iván y Ernesto son dueños). Proyecto de Pages: `pragmadev-web` (https://pragmadev-web.pages.dev). Cada cambio en `main` se publica solo.
 - Build command: `npm run build` · Output directory: `dist` · Variable `NODE_VERSION=22`.
 - `public/_headers`: noindex para `*.pages.dev` y caché larga de `/_astro/*`.
 - `public/_redirects`: `www` → `pragmadev.com.mx`.
