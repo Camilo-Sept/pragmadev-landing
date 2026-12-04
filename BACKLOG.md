@@ -28,6 +28,8 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
     - ✅ Nameservers cambiados en GoDaddy (2 dic 2026).
     - ✅ pragmadev.com.mx conectado a Pages; www redirige con una regla de Cloudflare.
     - ✅ Proyecto viejo de Vercel borrado (3 dic 2026).
+    - ✅ Proyecto nuevo de Pages `pragmadev-web` conectado a PragmaDevMX/pragmadev-landing (el viejo `pragmadev-landing` seguía ligado a Camilo-Sept y ya no publicaba solo). pragmadev.com.mx y www pasados al nuevo, llave propia de Resend (`landing-pragmadev`); formulario probado desde pragmadev.com.mx (3 dic 2026).
+    - ⏳ Borrar el proyecto viejo `pragmadev-landing` de Pages y la llave `pagina-pragmadev` de Resend cuando confirmes que todo va bien.
 
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
