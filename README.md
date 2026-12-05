@@ -17,7 +17,7 @@ Variables (ver `.env.example`): `PUBLIC_WHATSAPP_NUMBER` y `PUBLIC_COTIZADOR_URL
 
 - Repo: github.com/PragmaDevMX/pragmadev-landing (organización de PragmaDev; Iván y Ernesto son dueños). Proyecto de Pages: `pragmadev-web` (https://pragmadev-web.pages.dev). Cada cambio en `main` se publica solo.
 - Build command: `npm run build` · Output directory: `dist` · Variable `NODE_VERSION=22`.
-- `public/_headers`: noindex para `*.pages.dev` y caché larga de `/_astro/*`.
+- `public/_headers`: noindex para `*.pages.dev`, cabeceras de seguridad y caché larga de `/_astro/*`. La CSP de scripts y estilos la genera Astro (`security.csp` en `astro.config.mjs`) y solo existe en el build: pruébala con `npm run build` y `npx wrangler pages dev dist`.
 - `public/_redirects`: `www` → `pragmadev.com.mx`.
 
 ## Dónde está cada cosa

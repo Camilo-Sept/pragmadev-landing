@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { site, services } from '../data/site';
+import { JS_FLAG } from '../scripts/inline.mjs';
 
 // SEO siguiendo los lineamientos de Google Search Central:
 // título y descripción únicos por página, URL canónica, Open Graph para compartir,
@@ -48,11 +49,11 @@ const business = {
 <html lang="es-MX">
   <head>
     <meta charset="utf-8" />
-    <script is:inline>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('anim-fallback')},2500)</script>
+    <script is:inline set:html={JS_FLAG} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#03173A" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />

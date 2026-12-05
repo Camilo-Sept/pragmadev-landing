@@ -31,6 +31,10 @@ Fuente de verdad: PRD.md (v2, 1 dic 2026). Si algo nuevo aparece, se anota aquí
     - ✅ Proyecto nuevo de Pages `pragmadev-web` conectado a PragmaDevMX/pragmadev-landing (el viejo `pragmadev-landing` seguía ligado a Camilo-Sept y ya no publicaba solo). pragmadev.com.mx y www pasados al nuevo, llave propia de Resend (`landing-pragmadev`); formulario probado desde pragmadev.com.mx (3 dic 2026).
     - ⏳ Borrar el proyecto viejo `pragmadev-landing` de Pages y la llave `pagina-pragmadev` de Resend cuando confirmes que todo va bien.
 
+### Seguridad (después de la auditoría del 5 dic 2026)
+38. **Regla de Rate Limiting en el WAF de Cloudflare para /api/contacto** (el límite por IP del código es solo de mejor esfuerzo, por datacenter).
+39. **Desactivar la ofuscación de correos (Scrape Shield)** en Cloudflare para pragmadev.com.mx.
+
 ---------------------------------------- 🚩 **MVP** ----------------------------------------
 _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos reales._
 
@@ -50,6 +54,7 @@ _Hasta aquí la landing ya sirve: se publica y se pone a trabajar con prospectos
 
 ## Terminado
 
+- Seguridad y ajustes tras la auditoría (5 dic 2026): `/api/contacto` exige Origin de nuestra página (localhost solo en pruebas locales), tiempo mínimo obligatorio, solo JSON de hasta 10 KB (413/415), campos de una línea, servicio contra la lista blanca, Resend con tiempo límite de 8 s (si falla responde 502 y la página usa el plan B) y límite de 5 envíos por IP cada 10 min con la Cache API (mejor esfuerzo). Cabeceras de seguridad en `_headers` (HSTS, nosniff, Referrer-Policy, Permissions-Policy, X-Frame-Options, CSP de marcos/base/objetos/formularios) y CSP con hashes de Astro en cada página; noindex también en las vistas previas `*.pragmadev-web.pages.dev`. Página 404 con noindex y botones a inicio y WhatsApp. Enlaces al aviso de privacidad con barra final (`trailingSlash: 'always'`), igual que la canónica y el sitemap.
 - Pantallas de ejemplo (14, 16, 17): sección "Así se ven los sistemas que hacemos" con inventario, control de visitas y dashboard de ventas, datos ficticios y etiqueta de ejemplo (1 dic 2026).
 - Sprint 8: aviso de privacidad conforme a la LFPDPPP 2025 (12, falta nombre legal y domicilio), SEO según Google Search Central: título local, canónica, sitemap, robots, datos estructurados ProfessionalService y FAQPage, imagen para compartir, noindex en la URL de prueba (18). Guía en docs/SEO.md.
 - Sprint 7: sección de experiencia con 6 proyectos reales sin nombres (35), Nosotros reescrito con logo animado y las 6 razones con íconos, preguntas frecuentes con horario y datos estructurados para Google (33), menú con Experiencia y Preguntas, horario en el pie. "T.I." con puntos.

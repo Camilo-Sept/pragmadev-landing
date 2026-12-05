@@ -1,7 +1,7 @@
 ---
 import WaIcon from './WaIcon.astro';
 import MailIcon from './MailIcon.astro';
-import { site, services } from '../data/site';
+import { site, serviceOptions } from '../data/site';
 
 const facts = [
   { t: 'Respuesta el mismo día', p: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>' },
@@ -48,8 +48,7 @@ const facts = [
       <p class="err" id="contacto-error" role="alert" data-err hidden></p>
       <label>¿Qué necesitas?
         <select name="servicio" data-servicio>
-          {services.map((s) => <option value={s.option}>{s.option}</option>)}
-          <option value="No estoy seguro, quiero asesoría">No estoy seguro, quiero asesoría</option>
+          {serviceOptions.map((o) => <option value={o}>{o}</option>)}
         </select>
       </label>
       <label><span>Mensaje <span class="opt">(opcional)</span></span>
@@ -62,7 +61,7 @@ const facts = [
         <button type="submit" class="send mail" value="correo"><MailIcon size={20} />Enviar por correo</button>
       </div>
       <p class="ok" data-ok role="status" hidden></p>
-      <p class="legal">Al enviar aceptas nuestro <a href="/aviso-de-privacidad" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
+      <p class="legal">Al enviar aceptas nuestro <a href="/aviso-de-privacidad/" target="_blank" rel="noopener">aviso de privacidad</a>.</p>
     </form>
   </div>
 </section>
