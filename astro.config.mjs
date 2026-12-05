@@ -23,9 +23,10 @@ export default defineConfig({
         "default-src 'self'",
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self'",
+        // Cloudflare Web Analytics (lo inyecta Cloudflare): su script y a dónde manda las visitas.
+        "connect-src 'self' https://cloudflareinsights.com",
       ],
-      scriptDirective: { hashes: [sha256(JS_FLAG)] },
+      scriptDirective: { hashes: [sha256(JS_FLAG)], resources: ["'self'", 'https://static.cloudflareinsights.com'] },
       // Estilos: los de Astro van por hash; los atributos style="" (barras de las pantallas de ejemplo) se permiten.
       // Astro avisa en el build que 'self' no aplica a style-src-attr: es lo esperado.
       styleDirective: {
