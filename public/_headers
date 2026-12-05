@@ -9,9 +9,10 @@ https://:version.:project.pages.dev/*
 # Seguridad para todo el sitio.
 # La CSP de scripts y estilos (con hashes) la pone Astro en un <meta> de cada página (astro.config.mjs);
 # aquí van las reglas que no funcionan en un <meta> o que aplican a todo.
-# HSTS sin preload: si algún día se quita HTTPS de un subdominio, no queda atrapado en la lista de los navegadores.
+# HSTS solo para pragmadev.com.mx (sin includeSubDomains ni preload): mail., cpanel. y otros subdominios
+# los atiende GoDaddy y no sabemos si todos tienen certificado; con includeSubDomains dejarían de abrir.
 /*
-  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()

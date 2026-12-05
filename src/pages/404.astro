@@ -2,8 +2,6 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import WhatsAppFab from '../components/WhatsAppFab.astro';
-import WaIcon from '../components/WaIcon.astro';
-import { whatsappLink } from '../data/site';
 
 // Página para direcciones que no existen. Cloudflare Pages sirve dist/404.html con estado 404.
 // noindex: no debe aparecer en Google.
@@ -18,12 +16,9 @@ import { whatsappLink } from '../data/site';
     <div class="wrap doc">
       <p class="code">Error 404</p>
       <h1 class="display">No encontramos esta página</h1>
-      <p>Puede que el enlace esté incompleto o que la página haya cambiado de lugar. Desde la portada encuentras todo lo que hacemos, o escríbenos y te ayudamos.</p>
+      <p>Puede que el enlace esté incompleto o que la página haya cambiado de lugar. Desde la portada encuentras todo lo que hacemos, o escríbenos por WhatsApp con el botón de abajo y te ayudamos.</p>
       <div class="btns">
         <a class="home" href="/">Ir al inicio</a>
-        <a class="btn-wa wa" href={whatsappLink('Hola, llegué a una página que no existe en su sitio y quiero información.')} target="_blank" rel="noopener">
-          <WaIcon size={20} />Escríbenos por WhatsApp
-        </a>
       </div>
     </div>
   </main>
@@ -37,7 +32,6 @@ import { whatsappLink } from '../data/site';
   h1 { font-size: clamp(26px, 3.4vw, 42px); }
   p { color: var(--text-2); font-size: 18px; }
   .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
-  .home, .wa { min-height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; }
   .home { border: 1.5px solid var(--text-2); color: #fff; transition: background .15s ease; }
   .home:hover { background: rgba(255, 255, 255, .08); }
 </style>
